@@ -72,7 +72,7 @@ Abra `http://127.0.0.1:8766/ana-quiz/`. Não abra `index.html` por `file://`, po
 
 Os oito testes automatizados verificam contagens/esquema/referências, permutação, filtros e tamanhos de simulado, pontuação por IDs em 30 embaralhamentos, exclusão de respostas não confirmadas e simulados incompletos das estatísticas, revisão pela resposta mais recente, persistência e dados inválidos.
 
-Validação de navegador executada com Chrome/Playwright, além de verificação do modo estudo no navegador integrado: estudo correto/incorreto; quatro explicações; retomada; revisão; histórico; confirmação/cancelamento de reinício; tamanhos 10/20/40/80; simulado completo com 40/80 acertos; voltar e alterar respostas; encerramento em branco; filtro de um tema; armazenamento indisponível/corrompido; temas claro/escuro; viewports 1536×1024, 390×844 e 320×700; ausência de overflow horizontal, erros JavaScript e requisições externas. Capturas e o script de integração ficam fora do conteúdo publicado.
+Validação de navegador executada com Chrome/Playwright, além de verificação do modo estudo no navegador integrado: estudo correto/incorreto; quatro explicações; retomada; revisão; histórico; confirmação/cancelamento de reinício; tamanhos 10/20/40/80; simulado completo com 40/80 acertos; voltar e alterar respostas; encerramento em branco; filtro de um tema; armazenamento indisponível/corrompido; temas claro/escuro; viewports 1536×1024, 390×844 e 320×700; link de salto, seleção e confirmação por teclado, foco na correção; ausência de overflow horizontal, erros JavaScript e requisições externas. Capturas e o script de integração ficam fora do conteúdo publicado.
 
 ## Publicação
 

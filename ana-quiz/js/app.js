@@ -207,7 +207,11 @@ main.addEventListener('click', async e => {
 document.querySelectorAll('a[data-page], a.brand').forEach(a => a.addEventListener('click', e => {
   if (!bank) return; e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); navigate(a.dataset.page || 'study');
 }));
-window.addEventListener('hashchange', () => { if (bank) navigate(['stats','sources'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'study'); });
+window.addEventListener('hashchange', () => {
+  const target = location.hash.slice(1);
+  // The accessibility skip link changes only focus, never the current quiz view.
+  if (bank && ['study', 'stats', 'sources'].includes(target)) navigate(target);
+});
 window.addEventListener('storage', e => {
   if (e.key === STORAGE_KEY && bank) {
     const loaded = loadState(storage, s => validStoredSession(s)); state = loaded.state; saveBlocked = !!loaded.blocked;
