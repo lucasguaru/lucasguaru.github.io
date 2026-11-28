@@ -1,0 +1,10 @@
+{
+  "subjects": [
+    {
+      "id": "fenomenologia-av2",
+      "title": "Teorias Fenomenológicas Existenciais · AV2",
+      "description": "80 questões autorais de estudo, organizadas pelo roteiro da AV2. O PDF orienta os temas; não contém um gabarito. As respostas são sínteses didáticas fundamentadas nas referências complementares indicadas. Vinhetas são fictícias e não servem para diagnóstico.",
+      "file": "./data/fenomenologia-av2.json"
+    }
+  ]
+}

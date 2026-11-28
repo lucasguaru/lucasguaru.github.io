@@ -1,0 +1,3312 @@
+{
+  "id": "fenomenologia-av2",
+  "title": "Teorias Fenomenológicas Existenciais · AV2",
+  "version": 1,
+  "description": "80 questões autorais de estudo, organizadas pelo roteiro da AV2. O PDF orienta os temas; não contém um gabarito. As respostas são sínteses didáticas fundamentadas nas referências complementares indicadas. Vinhetas são fictícias e não servem para diagnóstico.",
+  "editorialNotes": [
+    "As páginas indicadas são as páginas físicas (1 a 5) do roteiro fornecido; o PDF original não é distribuído.",
+    "A numeração de capítulos varia entre edições. Em O Ser e o Nada, a discussão de má-fé encontra-se na primeira parte, capítulo II, e não no capítulo I indicado no roteiro. Em Yalom, as referências aqui usam os títulos das partes, evitando a numeração imprecisa do roteiro.",
+    "A sequência epoché → redução → variação eidética é o itinerário didático do roteiro, não uma afirmação de que toda investigação eidética exige previamente uma redução transcendental.",
+    "As três recusas são a organização didática do roteiro: crítica à redução naturalista/mensuração exaustiva, à interpretação que isola ou impõe sentido ao sintoma e à objetivação da pessoa. Não equivalem a rejeitar dados biológicos, diagnóstico ou toda interpretação.",
+    "As descrições de depressão são possibilidades fenomenológicas, não características universais de toda pessoa com diagnóstico. A angústia ontológica é uma condição estrutural, não sofrimento intenso obrigatório e constante."
+  ],
+  "topics": [
+    {
+      "id": "kierkegaard",
+      "title": "Kierkegaard e os estádios"
+    },
+    {
+      "id": "heidegger",
+      "title": "Heidegger e o privilégio do Dasein"
+    },
+    {
+      "id": "sartre",
+      "title": "Sartre: má-fé, em-si e para-si"
+    },
+    {
+      "id": "depressao",
+      "title": "Depressão e mundo vivido"
+    },
+    {
+      "id": "recusas",
+      "title": "As três recusas"
+    },
+    {
+      "id": "yalom",
+      "title": "Yalom e as formas de angústia"
+    },
+    {
+      "id": "husserl",
+      "title": "Husserl e o itinerário metodológico"
+    }
+  ],
+  "sources": [
+    {
+      "id": "kierkegaard-obras",
+      "title": "Kierkegaard — Enten-Eller (1843); Temor e Tremor (1843); A Doença para a Morte (1849)",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/#PrimLiteWorkKier",
+      "detail": "Obras primárias indicadas no roteiro; consultar Enten-Eller, parte II, sobre escolher a si mesmo; Temor e Tremor, Problema I; A Doença para a Morte, primeira parte. Link para bibliografia acadêmica das obras."
+    },
+    {
+      "id": "sep-kierkegaard",
+      "title": "Stanford Encyclopedia of Philosophy — Søren Kierkegaard",
+      "url": "https://plato.stanford.edu/entries/kierkegaard/",
+      "detail": "Referência acadêmica complementar, seção 3 (esferas de existência). A tripartição é uma simplificação didática e não esgota os pseudônimos e subdivisões de Kierkegaard."
+    },
+    {
+      "id": "heidegger-ser",
+      "title": "Heidegger — Ser e Tempo (1927), §§ 2–4 e 9–10",
+      "url": "https://plato.stanford.edu/entries/heidegger/",
+      "detail": "Obra primária indicada no roteiro. Link para exposição acadêmica e bibliografia; §§ 2–4: pergunta pelo ser e primazias; §§ 9–10: analítica do Dasein e distinção de antropologia, psicologia e biologia."
+    },
+    {
+      "id": "sartre-ser",
+      "title": "Sartre — O Ser e o Nada (1943)",
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "detail": "Introdução; primeira parte, capítulos I (negação) e II (má-fé); segunda parte, estruturas do para-si. Link para referência acadêmica complementar, seção 4, e bibliografia."
+    },
+    {
+      "id": "sartre-humanismo",
+      "title": "Sartre — O existencialismo é um humanismo (1946)",
+      "url": "https://plato.stanford.edu/entries/sartre/",
+      "detail": "Obra complementar para a fórmula existência precede a essência; referência acadêmica vinculada discute a conferência e sua relação com a ontologia."
+    },
+    {
+      "id": "ratcliffe",
+      "title": "Ratcliffe — The interpersonal structure of depression",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/136030/",
+      "detail": "Psychoanalytic Psychotherapy, 32(2), 122–139, 2018. Artigo do autor em repositório universitário; possibilidade e dimensão interpessoal da experiência depressiva."
+    },
+    {
+      "id": "fuchs",
+      "title": "Fuchs — Temporality and psychopathology",
+      "url": "https://doi.org/10.1007/s11097-010-9189-4",
+      "detail": "Phenomenology and the Cognitive Sciences, 12, 75–104 (2013; publicação online em 2010). Temporalidade implícita/explícita, corporificação e dessincronização interpessoal."
+    },
+    {
+      "id": "roehe",
+      "title": "Roehe — Uma abordagem fenomenológico-existencial para a questão do conhecimento em psicologia",
+      "url": "https://doi.org/10.1590/S1413-294X2006000200004",
+      "detail": "Estudos de Psicologia (Natal), 11(2), 2006. Artigo sobre crítica ao naturalismo e à separação entre conhecedor e conhecido."
+    },
+    {
+      "id": "corpo",
+      "title": "Prado, Caldas e Queiroz — O corpo em uma perspectiva fenomenológico-existencial: aproximações entre Heidegger e Merleau-Ponty",
+      "url": "https://www.scielo.br/j/pcp/a/vmktLpLLknSXJkKkR7MGHVJ/?lang=pt",
+      "detail": "Psicologia: Ciência e Profissão, 32(4), 2012 (publicado online em 2013). Artigo acadêmico sobre corporeidade e crítica à concepção do corpo como simples coisa extensa."
+    },
+    {
+      "id": "yalom",
+      "title": "Yalom — Existential Psychotherapy (1980)",
+      "url": "https://www.hachettebookgroup.com/titles/irvin-d-yalom/existential-psychotherapy/9780465021475/",
+      "detail": "Basic Books. Introdução e partes sobre morte, liberdade, isolamento e ausência de sentido; link da editora. A distinção estrutural/derivada da angústia é uma síntese didática existencial do roteiro, não um diagnóstico nosológico."
+    },
+    {
+      "id": "husserl",
+      "title": "Husserl — A Ideia da Fenomenologia (1907); Meditações Cartesianas (1931)",
+      "url": "https://plato.stanford.edu/entries/husserl/",
+      "detail": "Obras primárias indicadas no roteiro, especialmente primeira e segunda meditações. Link para referência acadêmica complementar, seção 3, e bibliografia."
+    },
+    {
+      "id": "may",
+      "title": "May — The Meaning of Anxiety (1950; edição revista, 1977)",
+      "url": "https://wwnorton.co.uk/books/9780393350876-the-meaning-of-anxiety-b6772881-32c3-4172-9404-f650587c45ec",
+      "detail": "W. W. Norton. Referência complementar para a distinção entre ansiedade normal e neurótica. Essa distinção auxilia, mas não torna idênticos todos os usos filosóficos de angústia ontológica."
+    },
+    {
+      "id": "husserl-eidetica",
+      "title": "Beyer — Edmund Husserl, Stanford Encyclopedia of Philosophy (arquivo de 2024)",
+      "url": "https://plato.stanford.edu/archives/spr2024/entries/husserl/",
+      "detail": "Verbete acadêmico de Christian Beyer, revisão de 2022. Discussão do método eidético, epoché, intencionalidade e redução fenomenológica."
+    },
+    {
+      "id": "daseinsanalyse",
+      "title": "Vitelli — Binswanger, Daseinsanalyse and the Issue of the Unconscious (2018)",
+      "url": "https://doi.org/10.1163/15691624-12341343",
+      "detail": "Journal of Phenomenological Psychology, 49, 1–42. Reconstrução histórica das relações com Husserl e Heidegger; diferencia as trajetórias de Binswanger e Boss."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "topic": "kierkegaard",
+      "type": "conceitual",
+      "prompt": "O que melhor caracteriza o estádio estético, na leitura proposta pelo roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Organizar a existência pelo interesse do instante, evitando assumir continuidade nos compromissos.",
+          "explanation": "O eixo é a maneira de existir e relacionar-se com as possibilidades, não a qualidade cultural dos interesses."
+        },
+        {
+          "id": "b",
+          "text": "Buscar experiências sensoriais em vez de atividades intelectuais.",
+          "explanation": "Um esteta pode ser intelectual e refinado; a oposição sensorial/intelectual não define os estádios."
+        },
+        {
+          "id": "c",
+          "text": "Priorizar deveres sociais sem interrogar sua origem.",
+          "explanation": "Conformidade social não define por si só o estético; falta aqui o modo de relação com a própria existência."
+        },
+        {
+          "id": "d",
+          "text": "Considerar toda repetição uma etapa necessária da fé.",
+          "explanation": "A repetição não é critério automático de fé, e a fuga do compromisso é relevante para o estético."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 1–2"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q002",
+      "topic": "kierkegaard",
+      "type": "pratica",
+      "prompt": "Lia frequenta cursos e terapias, mas abandona cada atividade quando a novidade passa, sem examinar sua própria participação nisso. Qual interpretação é mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A interrupção de compromissos caracteriza necessariamente o salto religioso.",
+          "explanation": "O salto religioso não se identifica com abandonar atividades, mas com uma relação existencial de fé."
+        },
+        {
+          "id": "b",
+          "text": "A terapia pode integrar uma relação estética com a vida quando é consumida como mais uma novidade.",
+          "explanation": "O tipo de atividade não garante apropriação ética; a vinheta destaca a fuga da continuidade."
+        },
+        {
+          "id": "c",
+          "text": "A atividade terapêutica já representa, em si, a escolha ética de si.",
+          "explanation": "Procurar terapia pode abrir uma possibilidade ética, mas não demonstra que a pessoa a assumiu."
+        },
+        {
+          "id": "d",
+          "text": "A diversidade de experiências indica que Lia superou o estádio estético.",
+          "explanation": "Acumular experiências pode justamente conservar o predomínio da novidade e do instante."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 7"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q003",
+      "topic": "kierkegaard",
+      "type": "conceitual",
+      "prompt": "Em Enten-Eller, o que significa escolher a si mesmo na perspectiva ética?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Descobrir uma personalidade pronta que dispensa escolhas posteriores.",
+          "explanation": "O si não é um objeto acabado cuja descoberta encerra a tarefa de existir."
+        },
+        {
+          "id": "b",
+          "text": "Adequar-se às regras sociais, independentemente de apropriação pessoal.",
+          "explanation": "A coincidência externa com deveres não demonstra a escolha existencial de si."
+        },
+        {
+          "id": "c",
+          "text": "Assumir a própria existência concreta como tarefa e responder por sua continuidade.",
+          "explanation": "A escolha envolve apropriação responsável de si, incluindo a história concreta, e não criação a partir do nada."
+        },
+        {
+          "id": "d",
+          "text": "Selecionar a identidade que oferece as experiências mais interessantes.",
+          "explanation": "Esse critério mantém o interesse da experiência como medida e não expressa a exigência ética."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 3–4"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q004",
+      "topic": "kierkegaard",
+      "type": "pratica",
+      "prompt": "Caio cumpre seus deveres apenas para evitar reprovação e nunca os assume como responsabilidade própria. O que se pode concluir?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A regularidade do comportamento prova a passagem ao ético.",
+          "explanation": "Regularidade observável e escolha de si são planos distintos; uma não prova automaticamente a outra."
+        },
+        {
+          "id": "b",
+          "text": "A presença de normas torna impossível qualquer relação estética.",
+          "explanation": "Uma pessoa pode seguir normas por conveniência ou interesse sem se apropriar eticamente de sua existência."
+        },
+        {
+          "id": "c",
+          "text": "A ausência de reflexão demonstra que Caio já vive a fé.",
+          "explanation": "A fé não é definida pela ausência de reflexão nem pelo automatismo dos hábitos."
+        },
+        {
+          "id": "d",
+          "text": "O cumprimento externo, isoladamente, não basta para caracterizar a apropriação ética.",
+          "explanation": "É necessário examinar como Caio se relaciona com seus deveres e consigo; comportamento regular não resolve a questão."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 4"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q005",
+      "topic": "kierkegaard",
+      "type": "conceitual",
+      "prompt": "Por que o salto religioso não é a conclusão necessária de um raciocínio?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque envolve apropriação existencial e compromisso de fé que uma demonstração não substitui.",
+          "explanation": "Argumentos podem participar da reflexão, mas não produzem por necessidade a existência na fé."
+        },
+        {
+          "id": "b",
+          "text": "Porque exige eliminar toda atividade reflexiva antes da decisão.",
+          "explanation": "Não se trata de proibir o pensamento, mas de reconhecer o limite da demonstração para produzir fé."
+        },
+        {
+          "id": "c",
+          "text": "Porque decorre inevitavelmente do amadurecimento psicológico.",
+          "explanation": "A passagem entre esferas não é um processo natural garantido pela idade ou maturação."
+        },
+        {
+          "id": "d",
+          "text": "Porque depende apenas de uma emoção mais intensa que as anteriores.",
+          "explanation": "Intensidade afetiva não equivale a compromisso religioso ou apropriação da fé."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 5"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q006",
+      "topic": "kierkegaard",
+      "type": "pratica",
+      "prompt": "Uma pessoa se comove com a narrativa de Abraão e admira sua fé, mas conserva uma relação de espectador com ela. Qual distinção é decisiva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A fé só pode ser reconhecida pela ausência de comoção.",
+          "explanation": "A presença ou ausência de emoção não funciona como critério suficiente de fé."
+        },
+        {
+          "id": "b",
+          "text": "Compreender ou admirar uma possibilidade de existência não equivale a realizá-la.",
+          "explanation": "A posição de espectador pode permanecer estética mesmo diante de um conteúdo religioso."
+        },
+        {
+          "id": "c",
+          "text": "Sentir admiração religiosa já constitui o salto de fé.",
+          "explanation": "A emoção diante da narrativa não comprova que a pessoa assumiu o modo de existência admirado."
+        },
+        {
+          "id": "d",
+          "text": "Conhecer a narrativa torna a relação necessariamente ética.",
+          "explanation": "Conhecimento temático não determina a esfera em que a pessoa existe."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 6"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q007",
+      "topic": "kierkegaard",
+      "type": "interpretativa",
+      "prompt": "Qual leitura evita transformar os estádios em uma psicologia do desenvolvimento?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordená-los pelo número de experiências que a pessoa acumulou.",
+          "explanation": "Quantidade de experiências não mede a transformação qualitativa da relação consigo."
+        },
+        {
+          "id": "b",
+          "text": "Defini-los pelo domínio teórico progressivo do estético, do ético e do religioso.",
+          "explanation": "Conhecimento teórico não garante apropriação existencial; uma pessoa pode conhecer as esferas sem mudar seu modo de viver."
+        },
+        {
+          "id": "c",
+          "text": "Entendê-los como modos de relação com a existência, sem sequência biográfica inevitável.",
+          "explanation": "A passagem envolve decisões e apropriações; idade cronológica não determina a esfera existencial."
+        },
+        {
+          "id": "d",
+          "text": "Identificá-los com juventude, vida adulta e velhice, respectivamente.",
+          "explanation": "Essa correspondência naturaliza mudanças que não são garantidas pelo envelhecimento."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Teste de si mesmo, a"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q008",
+      "topic": "kierkegaard",
+      "type": "pratica",
+      "prompt": "Duas pessoas gostam de música e festas. Uma assume compromissos duradouros; outra organiza tudo para evitar qualquer continuidade. O que a comparação mostra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A participação em festas exclui ambas da esfera ética.",
+          "explanation": "A vida ética não exige a extinção de interesses estéticos ou do prazer."
+        },
+        {
+          "id": "b",
+          "text": "O refinamento musical determina qual delas é ética.",
+          "explanation": "Sofisticação cultural e apropriação ética não são critérios equivalentes."
+        },
+        {
+          "id": "c",
+          "text": "A existência de algum compromisso elimina toda dimensão estética.",
+          "explanation": "As esferas não devem ser tratadas como compartimentos que apagam mecanicamente experiências anteriores."
+        },
+        {
+          "id": "d",
+          "text": "O conteúdo do prazer não basta para distinguir o estético do ético.",
+          "explanation": "A diferença aparece na relação com a própria vida e seus compromissos, não no objeto apreciado."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 1–3; teste b"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q009",
+      "topic": "kierkegaard",
+      "type": "interpretativa",
+      "prompt": "Um estudante descreve com precisão o ético e o religioso, mas os trata como estilos interessantes a experimentar sem se comprometer. O que sua precisão conceitual permite afirmar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ele pode falar dessas esferas permanecendo em uma relação estética com elas.",
+          "explanation": "Domínio discursivo e apropriação existencial são distintos; conhecer uma possibilidade não basta para habitá-la."
+        },
+        {
+          "id": "b",
+          "text": "Ele é ético porque consegue justificar teoricamente a responsabilidade.",
+          "explanation": "Uma justificação correta pode permanecer apenas contemplada, sem orientar a existência."
+        },
+        {
+          "id": "c",
+          "text": "Ele é religioso porque compreende intelectualmente o paradoxo.",
+          "explanation": "A compreensão intelectual não substitui a fé nem prova o salto."
+        },
+        {
+          "id": "d",
+          "text": "Ele já integra as três esferas por conhecer seus conceitos.",
+          "explanation": "Não há integração existencial automática produzida pela enumeração de conceitos."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 8"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q010",
+      "topic": "kierkegaard",
+      "type": "interpretativa",
+      "prompt": "Por que a fuga contínua da repetição importa para a análise do estético?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque a novidade é incompatível com a vida religiosa.",
+          "explanation": "A questão não é proibir novidades, mas compreender a orientação da existência."
+        },
+        {
+          "id": "b",
+          "text": "Porque pode expressar dificuldade de sustentar uma história própria para além da novidade.",
+          "explanation": "O problema não é repetir gestos, mas assumir continuidade em vez de depender sempre de novos estímulos."
+        },
+        {
+          "id": "c",
+          "text": "Porque qualquer mudança de atividade é sinal de irresponsabilidade.",
+          "explanation": "Mudanças podem ser assumidas responsavelmente; não se classifica uma existência por um ato isolado."
+        },
+        {
+          "id": "d",
+          "text": "Porque a rotina, por si mesma, realiza a escolha ética.",
+          "explanation": "Repetição mecânica de comportamentos não equivale a apropriação de si e de seus compromissos."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          1
+        ],
+        "section": "Questão 1 — Kierkegaard e os estádios",
+        "guide": "Perguntas-guia: 2"
+      },
+      "sourceIds": [
+        "kierkegaard-obras",
+        "sep-kierkegaard"
+      ]
+    },
+    {
+      "id": "q011",
+      "topic": "heidegger",
+      "type": "conceitual",
+      "prompt": "Qual conjunto expressa a tríplice primazia do Dasein em Ser e Tempo, § 4?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Moral, racional e espiritual.",
+          "explanation": "A primazia não é uma classificação de valor ou excelência entre espécies de entes."
+        },
+        {
+          "id": "b",
+          "text": "Individual, coletiva e transcendental.",
+          "explanation": "Essa divisão não identifica os níveis de prioridade envolvidos na pergunta pelo ser."
+        },
+        {
+          "id": "c",
+          "text": "Ôntica, ontológica e ôntico-ontológica.",
+          "explanation": "A existência caracteriza seu ser; ele compreende ser; e essa compreensão condiciona a possibilidade das ontologias."
+        },
+        {
+          "id": "d",
+          "text": "Biológica, psicológica e cultural.",
+          "explanation": "Essas dimensões podem interessar às ciências humanas, mas não nomeiam as três primazias do § 4."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 1"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q012",
+      "topic": "heidegger",
+      "type": "conceitual",
+      "prompt": "A primazia ôntica do Dasein significa que:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ele possui a teoria do ser mais completa entre os entes.",
+          "explanation": "A primazia ôntica não exige conhecimento filosófico explícito nem completude teórica."
+        },
+        {
+          "id": "b",
+          "text": "Seu valor moral é superior ao dos demais entes.",
+          "explanation": "A análise descreve uma estrutura de ser, não uma hierarquia moral."
+        },
+        {
+          "id": "c",
+          "text": "Sua consciência pode existir sem mundo ou situação.",
+          "explanation": "O Dasein é ser-no-mundo; a primazia não o transforma em sujeito isolado."
+        },
+        {
+          "id": "d",
+          "text": "Seu ser se determina pela existência, estando em jogo para ele próprio.",
+          "explanation": "Ôntico refere-se aqui ao ente que, ao existir, relaciona-se com seu próprio modo de ser."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 1–3"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q013",
+      "topic": "heidegger",
+      "type": "conceitual",
+      "prompt": "Por que a compreensão de ser do Dasein é chamada de pré-ontológica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque opera antes de ser elaborada como investigação conceitual explícita.",
+          "explanation": "A familiaridade prática com modos de ser não depende de uma teoria ontológica formulada."
+        },
+        {
+          "id": "b",
+          "text": "Porque ainda não tem qualquer relação com o ser.",
+          "explanation": "O prefixo indica ausência de elaboração temática, não ausência de compreensão de ser."
+        },
+        {
+          "id": "c",
+          "text": "Porque é uma etapa infantil posteriormente eliminada pela ciência.",
+          "explanation": "Não se trata de estágio de desenvolvimento que desaparece com a formação científica."
+        },
+        {
+          "id": "d",
+          "text": "Porque oferece acesso transparente e completo ao ser.",
+          "explanation": "Uma compreensão prévia pode ser vaga, encoberta e requerer explicitação fenomenológica."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 4"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q014",
+      "topic": "heidegger",
+      "type": "interpretativa",
+      "prompt": "Qual é a primazia ôntico-ontológica do Dasein?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dispensar toda análise ôntica em favor de um ser sem entes.",
+          "explanation": "A pergunta pelo ser parte de um ente e não se emancipa simplesmente de toda situação concreta."
+        },
+        {
+          "id": "b",
+          "text": "Ser condição de possibilidade das ontologias, pois nelas se exerce uma compreensão de ser.",
+          "explanation": "Investigar modos de ser já pressupõe o ente que compreende ser; daí a prioridade para a questão ontológica."
+        },
+        {
+          "id": "c",
+          "text": "Ser o fundamento causal da existência material de todos os entes.",
+          "explanation": "Condição da investigação ontológica não significa criar causalmente as coisas do mundo."
+        },
+        {
+          "id": "d",
+          "text": "Conciliar o valor moral humano com as explicações biológicas.",
+          "explanation": "A primazia não combina uma hierarquia de valor com uma teoria naturalista."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 1; 6"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q015",
+      "topic": "heidegger",
+      "type": "pratica",
+      "prompt": "Ao escolher entre manter ou abandonar um projeto, uma estudante decide também que possibilidade de si assumirá. O exemplo ilustra principalmente:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que cada decisão revela integralmente o sentido do ser.",
+          "explanation": "A implicação existencial de uma escolha não garante transparência ontológica completa."
+        },
+        {
+          "id": "b",
+          "text": "Que a facticidade desaparece quando a pessoa escolhe autenticamente.",
+          "explanation": "Escolhas permanecem situadas; autenticidade não apaga história, limites ou ser-lançado."
+        },
+        {
+          "id": "c",
+          "text": "Que no existir do Dasein está em jogo seu próprio modo de ser.",
+          "explanation": "A escolha não apenas modifica um objeto externo; implica uma possibilidade de ser da própria estudante."
+        },
+        {
+          "id": "d",
+          "text": "Que o Dasein se torna ontológico apenas durante decisões difíceis.",
+          "explanation": "A compreensão de ser integra a existência também no cotidiano e não surge só em crises."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 3"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q016",
+      "topic": "heidegger",
+      "type": "interpretativa",
+      "prompt": "A frase 'o Dasein é privilegiado por ser superior' deve ser corrigida como?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ele é superior apenas em complexidade cognitiva, não moralmente.",
+          "explanation": "Trocar superioridade moral por complexidade mantém um critério estranho à primazia ontológica."
+        },
+        {
+          "id": "b",
+          "text": "Ele é o único ente cuja existência tem valor intrínseco.",
+          "explanation": "A tese axiológica não fundamenta a analítica existencial de Ser e Tempo."
+        },
+        {
+          "id": "c",
+          "text": "Ele é privilegiado porque sua reflexão permite separar o saber filosófico da situação em que vive.",
+          "explanation": "A reflexão não retira o Dasein de seu ser-no-mundo; explicitar a situação difere de abandoná-la."
+        },
+        {
+          "id": "d",
+          "text": "Ele é um ente de acesso metodologicamente privilegiado à questão do ser.",
+          "explanation": "A prioridade decorre de sua relação compreensiva com o ser, e não de maior valor."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 2"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q017",
+      "topic": "heidegger",
+      "type": "conceitual",
+      "prompt": "Qual distinção entre Existenz, Existenzial e existenziell é adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Existenz nomeia o modo de ser do Dasein; Existenzial, sua estrutura ontológica; existenziell, suas possibilidades concretamente assumidas.",
+          "explanation": "A distinção separa modo de ser, explicitação estrutural e questões ônticas da existência."
+        },
+        {
+          "id": "b",
+          "text": "Existenz é existência física; Existenzial é emoção; existenziell é reflexão filosófica.",
+          "explanation": "A terminologia não divide matéria, afeto e pensamento nem reduz existência a presença física."
+        },
+        {
+          "id": "c",
+          "text": "Existenz é autenticidade; Existenzial é inautenticidade; existenziell é indiferença.",
+          "explanation": "Autenticidade e inautenticidade são possibilidades do Dasein, não traduções desses três termos."
+        },
+        {
+          "id": "d",
+          "text": "Existenz é teoria; Existenzial é decisão particular; existenziell é estrutura universal.",
+          "explanation": "Essa alternativa inverte os níveis ontológico e ôntico e transforma existência em teoria."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 8"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q018",
+      "topic": "heidegger",
+      "type": "interpretativa",
+      "prompt": "O que pode encobrir a compreensão de ser na cotidianidade?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O fato de a linguagem abolir toda compreensão pré-ontológica.",
+          "explanation": "A linguagem pode transmitir interpretações sedimentadas, mas não extingue a compreensão de ser."
+        },
+        {
+          "id": "b",
+          "text": "A familiaridade com interpretações herdadas e a absorção nas ocupações.",
+          "explanation": "O que orienta tacitamente a vida pode permanecer sem tematização justamente por parecer evidente."
+        },
+        {
+          "id": "c",
+          "text": "A inexistência de qualquer relação prévia do Dasein com os entes.",
+          "explanation": "Já há envolvimento compreensivo com os entes; o problema é sua explicitação, não a ausência absoluta."
+        },
+        {
+          "id": "d",
+          "text": "Uma deficiência intelectual que só atinge pessoas sem formação.",
+          "explanation": "O encobrimento é uma possibilidade estrutural cotidiana, não um diagnóstico de baixa escolaridade."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 5–6"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q019",
+      "topic": "heidegger",
+      "type": "interpretativa",
+      "prompt": "Por que a analítica existencial não se identifica com uma antropologia filosófica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque substitui toda investigação empírica por uma ciência completa da mente.",
+          "explanation": "Ela não é uma psicologia total e não reivindica substituir cada investigação empírica."
+        },
+        {
+          "id": "b",
+          "text": "Porque busca uma essência biológica comum a todos os indivíduos.",
+          "explanation": "Tal objetivo reconduziria a análise ao tipo de fundamentação que ela procura distinguir."
+        },
+        {
+          "id": "c",
+          "text": "Porque explicita estruturas do Dasein em função da pergunta pelo sentido do ser.",
+          "explanation": "Seu horizonte é a ontologia fundamental; não pretende apenas uma teoria das propriedades humanas."
+        },
+        {
+          "id": "d",
+          "text": "Porque não estuda nada que tenha relação com a existência humana.",
+          "explanation": "O Dasein somos nós mesmos; a diferença está na questão e no nível da análise."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Perguntas-guia: 7"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q020",
+      "topic": "heidegger",
+      "type": "pratica",
+      "prompt": "Um aluno afirma: 'Para compreender o ser, o Dasein precisa suspender sua facticidade e tornar-se um observador puro'. Qual resposta é melhor?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A suspensão só é possível após uma escolha existencial autêntica.",
+          "explanation": "Autenticidade não constitui uma técnica de eliminação da facticidade."
+        },
+        {
+          "id": "b",
+          "text": "A suspensão ocorre automaticamente quando se domina o vocabulário ontológico.",
+          "explanation": "Conhecer termos não remove história, mundo ou condição de ser-lançado."
+        },
+        {
+          "id": "c",
+          "text": "A proposta é correta porque a primazia ôntica exige neutralidade absoluta.",
+          "explanation": "A primazia ôntica se refere à existência, não a uma posição exterior à existência."
+        },
+        {
+          "id": "d",
+          "text": "A analítica parte do existir situado; a facticidade não é uma camada simplesmente descartável.",
+          "explanation": "O acesso fenomenológico requer explicitar o ser-no-mundo, e não convertê-lo em consciência sem situação."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          1,
+          2
+        ],
+        "section": "Questões 2 e 3 — Heidegger: o privilégio do Dasein",
+        "guide": "Teste de si mesmo, b"
+      },
+      "sourceIds": [
+        "heidegger-ser"
+      ]
+    },
+    {
+      "id": "q021",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "O que distingue estruturalmente a má-fé da mentira dirigida a outra pessoa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Na má-fé, a mesma consciência está implicada no que procura encobrir de si.",
+          "explanation": "Não há a simples separação entre um enganador informado e outro sujeito enganado."
+        },
+        {
+          "id": "b",
+          "text": "Na má-fé, o sujeito desconhece inteiramente aquilo que encobre.",
+          "explanation": "O problema sartriano exige alguma apreensão do que é evitado; ignorância completa não basta."
+        },
+        {
+          "id": "c",
+          "text": "Na mentira, quem engana precisa acreditar no conteúdo falso.",
+          "explanation": "A mentira pode envolver conhecimento da verdade e tentativa deliberada de ocultá-la de outro."
+        },
+        {
+          "id": "d",
+          "text": "Na má-fé, não há qualquer relação com a consciência.",
+          "explanation": "Má-fé é uma possibilidade da consciência e não um mecanismo exterior que a substitui."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 1–2"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q022",
+      "topic": "sartre",
+      "type": "interpretativa",
+      "prompt": "Por que reduzir a má-fé a uma inconsciência completa perde o problema filosófico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque qualquer informação esquecida continua plenamente disponível à reflexão.",
+          "explanation": "A análise não elimina o esquecimento nem afirma acesso reflexivo completo a toda informação."
+        },
+        {
+          "id": "b",
+          "text": "Porque a consciência precisa apreender de algum modo aquilo de que se desvia.",
+          "explanation": "A apreensão pode ser pré-reflexiva; isso não exige uma confissão explícita e permanente do autoencobrimento."
+        },
+        {
+          "id": "c",
+          "text": "Porque Sartre entende toda consciência como reflexão explícita sobre si.",
+          "explanation": "Consciência pré-reflexiva e reflexão não são equivalentes; consciência não implica tematização contínua."
+        },
+        {
+          "id": "d",
+          "text": "Porque a má-fé só ocorre quando há planejamento verbal do engano.",
+          "explanation": "A estrutura não depende de um plano formulado em palavras nem de cálculo deliberado."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 2"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q023",
+      "topic": "sartre",
+      "type": "pratica",
+      "prompt": "Um profissional afirma: 'Sou apenas meu cargo; minhas decisões são determinadas pelo papel'. Qual movimento de má-fé a frase exemplifica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconhecer adequadamente os limites da liberdade situada.",
+          "explanation": "Reconhecer limites não exige afirmar que eles eliminam toda participação nas decisões."
+        },
+        {
+          "id": "b",
+          "text": "Superar a má-fé ao identificar uma essência profissional estável.",
+          "explanation": "A identificação total com um papel é precisamente o problema ilustrado."
+        },
+        {
+          "id": "c",
+          "text": "Reduzir a própria existência à facticidade de um papel, encobrindo possibilidades.",
+          "explanation": "O papel é real, mas não esgota a existência como uma essência de coisa."
+        },
+        {
+          "id": "d",
+          "text": "Tratar a própria existência como pura transcendência, negando o cargo.",
+          "explanation": "Aqui o cargo é absolutizado, não negado; o movimento enfatiza o dado como destino."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 3"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q024",
+      "topic": "sartre",
+      "type": "pratica",
+      "prompt": "Uma pessoa que prejudicou colegas diz: 'Meu passado não significa nada; sou só minhas possibilidades futuras'. Qual análise é mais adequada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ela assume plenamente sua facticidade ao reconhecer o futuro.",
+          "explanation": "Assumir a facticidade exige reconhecer o passado concreto que a frase procura apagar."
+        },
+        {
+          "id": "b",
+          "text": "Ela se reduz ao em-si por aceitar uma identidade totalmente fixa.",
+          "explanation": "A frase faz o movimento inverso: nega o dado em favor de possibilidades desligadas da situação."
+        },
+        {
+          "id": "c",
+          "text": "Ela demonstra que a liberdade sartriana torna o passado irrelevante.",
+          "explanation": "O passado não determina mecanicamente o projeto, mas integra a situação a partir da qual se existe."
+        },
+        {
+          "id": "d",
+          "text": "Ela pode encobrir a facticidade ao se apresentar como pura transcendência.",
+          "explanation": "Projetar-se não apaga ações realizadas ou suas consequências; a liberdade é situada."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 3; em-si e para-si, 12"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q025",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "O que as duas direções da má-fé têm em comum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Dissimular a articulação entre facticidade e transcendência na liberdade situada.",
+          "explanation": "Uma direção fixa o sujeito como coisa; a outra o apresenta desligado de seus dados concretos."
+        },
+        {
+          "id": "b",
+          "text": "Admitir que só os fatos objetivos têm realidade.",
+          "explanation": "Isso descreve apenas a redução ao dado, não o movimento que nega a facticidade."
+        },
+        {
+          "id": "c",
+          "text": "Negar que o sujeito possua qualquer passado.",
+          "explanation": "A negação do passado exemplifica uma direção, mas não explica a fixação no papel ou identidade."
+        },
+        {
+          "id": "d",
+          "text": "Transformar o para-si efetivamente em uma coisa sem liberdade.",
+          "explanation": "A má-fé é uma maneira de viver a liberdade, não uma mudança ontológica que a elimina."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 3–5"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q026",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "Liberdade situada, em Sartre, significa:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ter uma essência previamente dada que orienta a melhor escolha.",
+          "explanation": "A fórmula repõe uma determinação essencial que a ontologia sartriana questiona."
+        },
+        {
+          "id": "b",
+          "text": "Projetar possibilidades a partir de condições que não foram inteiramente escolhidas.",
+          "explanation": "A liberdade se exerce numa situação; não equivale a poder produzir qualquer resultado desejado."
+        },
+        {
+          "id": "c",
+          "text": "Poder realizar qualquer projeto quando a vontade é suficientemente forte.",
+          "explanation": "Isso confunde liberdade com onipotência e apaga resistências, limites e condições concretas."
+        },
+        {
+          "id": "d",
+          "text": "Dispor de escolhas apenas quando não há restrições sociais.",
+          "explanation": "A existência de restrições não elimina por definição toda dimensão de liberdade."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 5; em-si e para-si, 12"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q027",
+      "topic": "sartre",
+      "type": "interpretativa",
+      "prompt": "A má-fé consegue suprimir a liberdade do para-si?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sim; a repetição de um comportamento remove a transcendência.",
+          "explanation": "Hábitos e repetições integram a situação, mas não comprovam eliminação ontológica da liberdade."
+        },
+        {
+          "id": "b",
+          "text": "Não; por isso nenhuma atitude de má-fé produz consequências concretas.",
+          "explanation": "Não suprimir a liberdade não torna a má-fé inofensiva ou sem efeitos na vida."
+        },
+        {
+          "id": "c",
+          "text": "Não; ela é um modo de exercê-la procurando ocultar seu caráter situado.",
+          "explanation": "A fuga da liberdade continua sendo uma possibilidade da própria existência livre."
+        },
+        {
+          "id": "d",
+          "text": "Sim; ao acreditar num papel, a consciência muda de natureza.",
+          "explanation": "A crença não converte ontologicamente o para-si em em-si."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 6"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q028",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "Qual formulação caracteriza melhor o em-si?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consciência reflexiva que conhece integralmente sua própria essência.",
+          "explanation": "Em-si não é uma consciência mais transparente; a diferença é de modo de ser."
+        },
+        {
+          "id": "b",
+          "text": "Projeto aberto que se define pelo que ainda não é.",
+          "explanation": "Projeto e relação com possibilidades pertencem à descrição do para-si."
+        },
+        {
+          "id": "c",
+          "text": "Negatividade que introduz distância em relação ao dado.",
+          "explanation": "Essa negatividade caracteriza o para-si, não a plenitude do em-si."
+        },
+        {
+          "id": "d",
+          "text": "Ser pleno, identidade consigo e ausência da distância interna própria da consciência.",
+          "explanation": "O em-si não mantém consigo a relação de não coincidência que caracteriza o para-si."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 7"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q029",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "O para-si se caracteriza por:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Consciência, não coincidência consigo e abertura a possibilidades.",
+          "explanation": "O para-si relaciona-se com o dado ultrapassando-o em projetos; não é uma identidade compacta."
+        },
+        {
+          "id": "b",
+          "text": "Plenitude de identidade e ausência de qualquer relação com o nada.",
+          "explanation": "Essa caracterização aproxima-se do em-si e apaga a negatividade da consciência."
+        },
+        {
+          "id": "c",
+          "text": "Uma substância mental isolada de toda situação concreta.",
+          "explanation": "A consciência sartriana é intencional e situada, não uma coisa interior autossuficiente."
+        },
+        {
+          "id": "d",
+          "text": "Uma coisa que adquiriu um grau maior de organização.",
+          "explanation": "A distinção entre em-si e para-si é ontológica, não uma escala de complexidade."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 8"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q030",
+      "topic": "sartre",
+      "type": "interpretativa",
+      "prompt": "Por que a diferença entre em-si e para-si não é de grau de reflexividade?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque o em-si possui uma reflexão mínima, ainda não verbal.",
+          "explanation": "A hipótese atribui consciência ao em-si e converte a distinção de natureza em diferença de intensidade."
+        },
+        {
+          "id": "b",
+          "text": "Porque distingue identidade de ser e não coincidência consciente, não níveis numa mesma escala.",
+          "explanation": "Até a consciência pré-reflexiva é para-si; reflexão não cria sozinha a diferença ontológica."
+        },
+        {
+          "id": "c",
+          "text": "Porque o para-si é o em-si depois de atingir consciência plena.",
+          "explanation": "Isso trata modos de ser distintos como fases de um único desenvolvimento quantitativo."
+        },
+        {
+          "id": "d",
+          "text": "Porque a reflexão elimina toda relação do para-si com o mundo.",
+          "explanation": "Refletir não apaga intencionalidade ou situação e não é o critério da distinção."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 9"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q031",
+      "topic": "sartre",
+      "type": "pratica",
+      "prompt": "Ao afirmar 'fui covarde nessa situação, mas isso não esgota quem posso ser', uma pessoa reconhece qual estrutura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A possibilidade de transformar o passado em um fato inexistente.",
+          "explanation": "Ultrapassar o dado em um projeto não altera retroativamente a ocorrência do passado."
+        },
+        {
+          "id": "b",
+          "text": "A identidade plena entre consciência e comportamento realizado.",
+          "explanation": "A frase recusa justamente que um ato esgote a existência como identidade fixa."
+        },
+        {
+          "id": "c",
+          "text": "A distância interna entre o dado de sua história e suas possibilidades.",
+          "explanation": "Ela reconhece o ocorrido sem tratá-lo como essência definitiva; não coincidência não significa apagar o passado."
+        },
+        {
+          "id": "d",
+          "text": "A separação de duas personalidades independentes dentro da mente.",
+          "explanation": "A distância é ontológica e não designa uma divisão clínica em pessoas internas."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 10; 12"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q032",
+      "topic": "sartre",
+      "type": "conceitual",
+      "prompt": "O que significa nadificação na análise sartriana?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A destruição física do objeto pela força da consciência.",
+          "explanation": "Nadificar não significa aniquilar materialmente as coisas percebidas."
+        },
+        {
+          "id": "b",
+          "text": "O desaparecimento de toda facticidade quando se toma uma decisão.",
+          "explanation": "A distância em relação ao dado não remove as condições reais de uma situação."
+        },
+        {
+          "id": "c",
+          "text": "A perda de consciência que antecede qualquer ato livre.",
+          "explanation": "A negatividade é uma estrutura da consciência, não sua suspensão."
+        },
+        {
+          "id": "d",
+          "text": "A introdução de distância e negação pela qual o dado não encerra todas as possibilidades.",
+          "explanation": "O nada não é uma substância adicional; a negatividade permite considerar ausência, alternativa e projeto."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          2
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 11"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q033",
+      "topic": "sartre",
+      "type": "pratica",
+      "prompt": "Uma estudante reconhece limites financeiros reais e reorganiza seu projeto de formação. Qual leitura é compatível com liberdade situada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Os limites integram a situação em que ela retoma possibilidades, sem garantia de sucesso.",
+          "explanation": "A formulação evita tanto negar condições concretas quanto transformá-las numa essência total."
+        },
+        {
+          "id": "b",
+          "text": "Os limites só existem porque ela escolheu interpretá-los como obstáculos.",
+          "explanation": "A significação prática envolve projetos, mas isso não torna recursos materiais uma criação arbitrária."
+        },
+        {
+          "id": "c",
+          "text": "A reorganização prova que todas as oportunidades estão igualmente disponíveis.",
+          "explanation": "Escolher não implica igualdade efetiva de oportunidades ou poder ilimitado de ação."
+        },
+        {
+          "id": "d",
+          "text": "A presença de limites exclui qualquer responsabilidade por novos projetos.",
+          "explanation": "Condições restritivas e participação situada não são categorias mutuamente excludentes."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 5; em-si e para-si, 12"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q034",
+      "topic": "sartre",
+      "type": "interpretativa",
+      "prompt": "No contexto ontológico do roteiro, o que expressa 'a existência precede a essência'?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Que existe uma essência universal oculta a ser descoberta pela introspecção.",
+          "explanation": "Isso recoloca uma determinação anterior que o enunciado procura questionar."
+        },
+        {
+          "id": "b",
+          "text": "Que o humano não está inicialmente definido por uma essência pronta que determine seus projetos.",
+          "explanation": "A tese descreve uma condição do existir e tem consequências éticas, sem ser só um mandamento moral."
+        },
+        {
+          "id": "c",
+          "text": "Que a pessoa deve agir espontaneamente sem avaliar consequências.",
+          "explanation": "Não se deduz da tese uma recomendação de impulsividade ou de ausência de reflexão."
+        },
+        {
+          "id": "d",
+          "text": "Que cada escolha cria também todas as condições materiais da vida.",
+          "explanation": "A precedência da existência não elimina facticidade e resistências reais."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Em-si e para-si, 13"
+      },
+      "sourceIds": [
+        "sartre-ser",
+        "sartre-humanismo"
+      ]
+    },
+    {
+      "id": "q035",
+      "topic": "sartre",
+      "type": "interpretativa",
+      "prompt": "Qual uso do conceito de má-fé é conceitualmente mais cuidadoso?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Diagnosticar má-fé sempre que alguém relata limites reais.",
+          "explanation": "Reconhecer limites pode expressar lucidez sobre a facticidade, não necessariamente fuga da liberdade."
+        },
+        {
+          "id": "b",
+          "text": "Identificar má-fé com ignorância involuntária de uma informação factual.",
+          "explanation": "A estrutura envolve a relação da consciência consigo e não se esgota na falta de informação."
+        },
+        {
+          "id": "c",
+          "text": "Investigar como alguém encobre sua liberdade situada, sem reduzi-lo a um rótulo moral.",
+          "explanation": "Má-fé descreve uma estrutura de autoencobrimento; não se identifica simplesmente com maldade ou hipocrisia."
+        },
+        {
+          "id": "d",
+          "text": "Classificar toda contradição entre discurso e comportamento como má-fé.",
+          "explanation": "Contradições podem ter diferentes sentidos; a discrepância externa não prova a estrutura sartriana."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          2,
+          3
+        ],
+        "section": "Questões 4 e 5 — Sartre: má-fé, em-si e para-si",
+        "guide": "Perguntas-guia: Má-fé, 1–6; teste a"
+      },
+      "sourceIds": [
+        "sartre-ser"
+      ]
+    },
+    {
+      "id": "q036",
+      "topic": "depressao",
+      "type": "conceitual",
+      "prompt": "Na perspectiva do roteiro, chamar a depressão de reconfiguração global do mundo vivido significa investigar:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qual sintoma isolado causa necessariamente todos os demais.",
+          "explanation": "A descrição fenomenológica não pressupõe uma causalidade única identificável por um sintoma."
+        },
+        {
+          "id": "b",
+          "text": "Como uma interpretação pessimista se acrescenta a um mundo vivido inalterado.",
+          "explanation": "A alteração pode atingir o próprio modo de sentir possibilidades, não só juízos sobre um mundo estável."
+        },
+        {
+          "id": "c",
+          "text": "Qual alteração biológica torna dispensável a descrição em primeira pessoa.",
+          "explanation": "Investigar biologia não substitui compreender como a pessoa vive sua condição."
+        },
+        {
+          "id": "d",
+          "text": "Como corpo, tempo, possibilidades e relações se transformam em conjunto na experiência.",
+          "explanation": "O foco é a organização do vivido; sintomas reconhecíveis podem participar de uma transformação articulada."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 1–2"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q037",
+      "topic": "depressao",
+      "type": "pratica",
+      "prompt": "Uma pessoa diz: 'Sei que existem cursos, encontros e viagens, mas nada disso se apresenta como algo que eu possa realmente viver'. O que está em questão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma alteração da abertura às possibilidades, além do conhecimento abstrato de opções.",
+          "explanation": "Reconhecer alternativas intelectualmente pode coexistir com não senti-las como possibilidades próprias."
+        },
+        {
+          "id": "b",
+          "text": "A ausência objetiva de qualquer alternativa no ambiente.",
+          "explanation": "A pessoa reconhece opções existentes; a dificuldade descrita está em sua possibilidade vivida."
+        },
+        {
+          "id": "c",
+          "text": "Uma falha exclusiva de memória sobre atividades antes prazerosas.",
+          "explanation": "O relato não é de esquecimento, mas de mudança na relação atual com o possível."
+        },
+        {
+          "id": "d",
+          "text": "Uma decisão deliberada de não assumir responsabilidades.",
+          "explanation": "A descrição do sofrimento não autoriza reduzi-lo a escolha voluntária ou julgamento moral."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 3–4"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q038",
+      "topic": "depressao",
+      "type": "conceitual",
+      "prompt": "O que a expressão 'possibilidade de possíveis' procura destacar no estudo de Ratcliffe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A certeza racional de que o futuro será melhor que o presente.",
+          "explanation": "Abertura ao possível não é garantia de melhora ou previsão otimista."
+        },
+        {
+          "id": "b",
+          "text": "O horizonte pelo qual algo pode aparecer como possibilidade significativa, e não apenas uma opção particular.",
+          "explanation": "A expressão indica uma condição de abertura do vivido; perder uma oportunidade não equivale a perder esse horizonte."
+        },
+        {
+          "id": "c",
+          "text": "A probabilidade estatística de ocorrer um evento favorável.",
+          "explanation": "Probabilidade é uma estimativa sobre eventos, distinta do modo de sentir que algo pode acontecer para si."
+        },
+        {
+          "id": "d",
+          "text": "A capacidade de listar todos os cenários logicamente concebíveis.",
+          "explanation": "Uma lista intelectual de cenários não assegura que eles sejam experienciados como possibilidades."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 4"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q039",
+      "topic": "depressao",
+      "type": "interpretativa",
+      "prompt": "Qual descrição é compatível com a análise de Fuchs sobre temporalidade depressiva?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A pessoa necessariamente experimenta aceleração corporal e social uniforme.",
+          "explanation": "Isso apaga a possibilidade de inibição e dessincronização enfatizada na análise da melancolia."
+        },
+        {
+          "id": "b",
+          "text": "O tempo vivido permanece intacto enquanto só o pensamento sobre ele se altera.",
+          "explanation": "A alteração pode alcançar o fluxo prático e corporal da vida, além de opiniões explícitas."
+        },
+        {
+          "id": "c",
+          "text": "O devir vivido pode ficar inibido e dessincronizado em relação aos ritmos do ambiente e dos outros.",
+          "explanation": "A questão articula temporalidade, corpo e intersubjetividade; não equivale apenas a medir minutos subjetivos."
+        },
+        {
+          "id": "d",
+          "text": "A duração subjetiva de cada intervalo basta para explicar integralmente a temporalidade depressiva.",
+          "explanation": "A análise inclui corpo e dessincronização com o ambiente; uma medida de duração não esgota essas relações."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 5–6"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q040",
+      "topic": "depressao",
+      "type": "pratica",
+      "prompt": "'O quarto parece pesado; atravessá-lo exige um esforço enorme, embora sua medida seja a mesma'. Qual dimensão se evidencia?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma redução uniforme da estimativa visual de distâncias.",
+          "explanation": "O relato fala de alcance prático e esforço; isso não equivale a uma distorção mensurável da percepção de distância."
+        },
+        {
+          "id": "b",
+          "text": "Um erro perceptivo que torna irrelevante a descrição do paciente.",
+          "explanation": "Mesmo sem mudança métrica, a experiência relatada é um dado relevante para compreensão clínica."
+        },
+        {
+          "id": "c",
+          "text": "Uma separação completa entre espaço e corpo.",
+          "explanation": "A dificuldade de alcançar e atravessar o espaço mostra justamente seu vínculo com a corporeidade."
+        },
+        {
+          "id": "d",
+          "text": "A transformação do espaço vivido como campo de alcance e ação.",
+          "explanation": "Distâncias práticas e solicitações do ambiente não se reduzem a dimensões geométricas."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 6"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q041",
+      "topic": "depressao",
+      "type": "pratica",
+      "prompt": "Uma pessoa descreve o próprio corpo como pesado e resistente, antes vivido como meio espontâneo de agir. O contraste remete a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma alteração da corporeidade vivida, em que o corpo pode tornar-se obstáculo à ação.",
+          "explanation": "O corpo comparece como peso e esforço no próprio viver, não somente como objeto examinado externamente."
+        },
+        {
+          "id": "b",
+          "text": "Uma simples troca do corpo biológico por uma representação mental.",
+          "explanation": "Corpo vivido e corpo objetivo não são dois corpos que se substituem."
+        },
+        {
+          "id": "c",
+          "text": "Uma prova de que não há participação corporal na depressão.",
+          "explanation": "O relato evidencia participação corporal, ainda que não explique sozinho mecanismos biológicos."
+        },
+        {
+          "id": "d",
+          "text": "Uma descrição equivalente à medida clínica de massa corporal.",
+          "explanation": "Peso vivido e massa medida são dimensões diferentes, embora possam ser investigadas conjuntamente."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 6; teste b"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q042",
+      "topic": "depressao",
+      "type": "interpretativa",
+      "prompt": "Quando o mundo deixa de aparecer como campo de convites práticos, o que pode ocorrer na depressão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Toda atividade conserva o mesmo apelo, mas a pessoa decide não atender às solicitações.",
+          "explanation": "A alteração do campo de convites não se reduz à decisão deliberada de ignorar apelos que permaneceriam intactos."
+        },
+        {
+          "id": "b",
+          "text": "Atividades familiares podem perder seu apelo e aparecer como exigências inacessíveis ou indiferentes.",
+          "explanation": "A mudança atinge o modo como as coisas solicitam a ação, não apenas uma decisão sobre tarefas particulares."
+        },
+        {
+          "id": "c",
+          "text": "Uma avaliação consciente negativa que deixa intacto o apelo prático dos objetos.",
+          "explanation": "O relato aponta justamente mudança no apelo vivido; reduzi-lo a juízo explícito perde essa transformação."
+        },
+        {
+          "id": "d",
+          "text": "A pessoa adquire liberdade ilimitada diante de obrigações anteriores.",
+          "explanation": "Perda de solicitações vividas não é liberdade onipotente; pode ser vivida como fechamento e incapacidade."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 7"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q043",
+      "topic": "depressao",
+      "type": "interpretativa",
+      "prompt": "No contraste didático do roteiro, como diferenciar o futuro ameaçador da ansiedade do fechamento depressivo de possibilidades?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A ansiedade sempre amplia possibilidades positivas; a depressão apenas reduz sua quantidade.",
+          "explanation": "A ameaça e a qualidade da abertura importam; contar opções não captura a diferença fenomenológica."
+        },
+        {
+          "id": "b",
+          "text": "As duas experiências têm estrutura idêntica e diferem somente pela intensidade.",
+          "explanation": "O roteiro procura distinguir modos de relação com o futuro, não apenas graus de sofrimento."
+        },
+        {
+          "id": "c",
+          "text": "Na ansiedade, o porvir pode impor possibilidades ameaçadoras; na depressão, possibilidades significativas podem deixar de se abrir.",
+          "explanation": "É um contraste de estruturas possíveis do vivido, não uma regra que proíba coexistência clínica de ansiedade e depressão."
+        },
+        {
+          "id": "d",
+          "text": "A ansiedade altera apenas o corpo, enquanto a depressão altera apenas o pensamento.",
+          "explanation": "Ambas podem envolver corpo, temporalidade e relação com o mundo; essa divisão é artificial."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 8"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q044",
+      "topic": "depressao",
+      "type": "pratica",
+      "prompt": "Duas pessoas recebem a mesma pontuação em uma escala de depressão, mas descrevem relações muito diferentes com tempo, corpo e outros. O que isso indica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A igualdade de escores comprova que os dois mundos vividos são iguais.",
+          "explanation": "A equivalência numérica não estabelece identidade fenomenológica."
+        },
+        {
+          "id": "b",
+          "text": "Uma das pessoas necessariamente relatou seus sintomas de forma incorreta.",
+          "explanation": "Diferentes experiências podem produzir o mesmo total sem que haja erro no relato."
+        },
+        {
+          "id": "c",
+          "text": "A entrevista deve ignorar sintomas para preservar a singularidade.",
+          "explanation": "Investigar singularidade não exige abandonar sintomas, mas compreendê-los em suas relações."
+        },
+        {
+          "id": "d",
+          "text": "A medida pode ser útil sem esgotar a estrutura e a singularidade de cada experiência.",
+          "explanation": "Um escore agrega informações específicas, mas não substitui a investigação do mundo vivido."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 1–2"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q045",
+      "topic": "depressao",
+      "type": "pratica",
+      "prompt": "'Meus amigos continuam presentes, mas sinto que não consigo participar do mesmo mundo que eles'. Qual escuta corresponde à perspectiva estudada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Explorar a alteração de pertencimento e de possibilidades compartilhadas, mesmo havendo vínculos.",
+          "explanation": "A presença de contatos não garante que a pessoa viva conexão, participação ou abertura interpessoal."
+        },
+        {
+          "id": "b",
+          "text": "Concluir que a pessoa não tem contatos sociais suficientes.",
+          "explanation": "O relato distingue presença objetiva dos amigos e experiência de participação no mundo comum."
+        },
+        {
+          "id": "c",
+          "text": "Explicar o relato apenas como uma crença falsa sobre a amizade.",
+          "explanation": "Essa redução deixa de investigar a transformação afetiva e corporal do vínculo vivido."
+        },
+        {
+          "id": "d",
+          "text": "Tratar o isolamento como essência universal de qualquer depressão.",
+          "explanation": "A vinheta mostra uma possibilidade relevante, não um critério universal para todas as experiências depressivas."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 6 — Depressão como reconfiguração do mundo vivido",
+        "guide": "Perguntas-guia: 6"
+      },
+      "sourceIds": [
+        "ratcliffe",
+        "fuchs"
+      ]
+    },
+    {
+      "id": "q046",
+      "topic": "recusas",
+      "type": "conceitual",
+      "prompt": "Na primeira recusa do roteiro, qual tese é posta em questão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A de que existam diferenças entre as experiências de pacientes.",
+          "explanation": "A singularidade do vivido é preservada, não negada pela abordagem."
+        },
+        {
+          "id": "b",
+          "text": "A de que mensurar processos objetivos esgota a compreensão da existência e do sofrimento.",
+          "explanation": "A crítica dirige-se à redução do vivido ao mensurável, não ao uso contextualizado de medidas."
+        },
+        {
+          "id": "c",
+          "text": "A de que dados biológicos possam ter alguma relevância clínica.",
+          "explanation": "Recusar o naturalismo reducionista não significa negar corpo biológico ou sua importância."
+        },
+        {
+          "id": "d",
+          "text": "A de que relatos em primeira pessoa possam ser examinados com rigor.",
+          "explanation": "A fenomenologia busca justamente rigor na descrição, sem reduzi-lo à quantificação."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 1–3"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q047",
+      "topic": "recusas",
+      "type": "pratica",
+      "prompt": "Ao tocar piano, o corpo é vivido como habilidade que alcança as teclas; em um exame, a mão é medida anatomicamente. Como distinguir essas perspectivas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Leib designa uma mente sem corpo; Körper designa toda experiência concreta.",
+          "explanation": "O corpo vivido não é mente desencarnada; é a própria corporeidade experienciada."
+        },
+        {
+          "id": "b",
+          "text": "Leib e Körper são nomes de estágios sucessivos do desenvolvimento.",
+          "explanation": "A distinção não descreve uma cronologia de maturação corporal."
+        },
+        {
+          "id": "c",
+          "text": "A primeira destaca Leib; a segunda, Körper, sem supor dois corpos separados.",
+          "explanation": "São modos de acesso à corporeidade: experiência operante e corpo tematizado objetivamente."
+        },
+        {
+          "id": "d",
+          "text": "A primeira é Körper porque há movimento; a segunda é Leib porque há atenção.",
+          "explanation": "Movimento não define o corpo objetivo, e atenção não basta para transformar medida em corpo vivido."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 2"
+      },
+      "sourceIds": [
+        "roehe",
+        "corpo"
+      ]
+    },
+    {
+      "id": "q048",
+      "topic": "recusas",
+      "type": "interpretativa",
+      "prompt": "Qual posição expressa a crítica ao naturalismo sem negar o biológico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aceitar o biológico apenas quando a pessoa não atribui sentido à experiência.",
+          "explanation": "Sentido e corporeidade não são domínios mutuamente excludentes que autorizem esse critério."
+        },
+        {
+          "id": "b",
+          "text": "Tratar todo achado orgânico como irrelevante para a clínica.",
+          "explanation": "Essa exclusão transforma a crítica ao reducionismo numa negação indevida de dados clínicos."
+        },
+        {
+          "id": "c",
+          "text": "Explicar o vivido inteiramente por mecanismos orgânicos, usando a entrevista como ilustração.",
+          "explanation": "A entrevista ficaria subordinada a uma explicação já totalizada, reproduzindo a redução criticada."
+        },
+        {
+          "id": "d",
+          "text": "Investigar processos orgânicos e experiência vivida sem reduzir esta àqueles.",
+          "explanation": "A relação entre dimensões não exige que uma esgote o sentido da outra."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 3"
+      },
+      "sourceIds": [
+        "roehe",
+        "corpo"
+      ]
+    },
+    {
+      "id": "q049",
+      "topic": "recusas",
+      "type": "pratica",
+      "prompt": "Um terapeuta ouve 'não consigo sair de casa' e aplica imediatamente uma interpretação fixa, sem explorar o que sair significa para a pessoa. Qual recusa é especialmente pertinente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A recusa de isolar o sintoma e lhe impor um sentido antes de compreender seu contexto vivido.",
+          "explanation": "O mesmo enunciado pode integrar estruturas diferentes; sua significação precisa ser investigada no encontro."
+        },
+        {
+          "id": "b",
+          "text": "A recusa de qualquer formulação interpretativa, inclusive provisória e dialogada.",
+          "explanation": "A crítica não proíbe toda compreensão interpretativa; questiona sua imposição como explicação pronta."
+        },
+        {
+          "id": "c",
+          "text": "A recusa de reconhecer comportamentos observáveis na avaliação.",
+          "explanation": "O comportamento continua relevante, mas não carrega sozinho um significado clínico completo."
+        },
+        {
+          "id": "d",
+          "text": "A recusa de escutar o relato por não ser mensurável.",
+          "explanation": "Isso inverteria a prioridade da descrição do vivido defendida pelo roteiro."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 4"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q050",
+      "topic": "recusas",
+      "type": "conceitual",
+      "prompt": "Por que um sintoma não deve ser tratado como entidade isolada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque cada sintoma corresponde a uma causa universal oculta.",
+          "explanation": "Uma chave causal universal imposta previamente repetiria a redução que se procura evitar."
+        },
+        {
+          "id": "b",
+          "text": "Porque seu sentido se articula ao modo de existir, aos vínculos e à situação da pessoa.",
+          "explanation": "O sintoma não é apenas uma peça independente que se soma às outras para formar a existência."
+        },
+        {
+          "id": "c",
+          "text": "Porque ele só existe quando o terapeuta lhe atribui um significado.",
+          "explanation": "A participação do terapeuta não significa fabricar arbitrariamente a experiência do outro."
+        },
+        {
+          "id": "d",
+          "text": "Porque toda descrição de sintoma é necessariamente falsa.",
+          "explanation": "A descrição pode ser válida; o problema é tomá-la fora da configuração em que aparece."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 4"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q051",
+      "topic": "recusas",
+      "type": "interpretativa",
+      "prompt": "Como a recusa do modelo que reduz a pessoa a sintomas se relaciona ao diagnóstico nosológico?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Exige que a classificação determine antecipadamente o sentido de todo relato.",
+          "explanation": "Isso subordina a experiência singular a um esquema que deveria permanecer questionável."
+        },
+        {
+          "id": "b",
+          "text": "Permite diagnosticar apenas pela intuição, dispensando critérios e contexto.",
+          "explanation": "A crítica não autoriza arbitrariedade nem abandono do rigor clínico."
+        },
+        {
+          "id": "c",
+          "text": "Pode-se usar classificações sem tomá-las como descrição exaustiva da pessoa.",
+          "explanation": "O diagnóstico pode orientar comunicação e cuidado, mas não encerra a investigação de como ela vive."
+        },
+        {
+          "id": "d",
+          "text": "Exige abolir qualquer classificação, mesmo quando útil ao cuidado.",
+          "explanation": "Essa conclusão confunde crítica ao reducionismo com proibição de recursos clínicos."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          3
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 5"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q052",
+      "topic": "recusas",
+      "type": "pratica",
+      "prompt": "Numa consulta, alguém é tratado apenas como 'um caso de uma categoria', sem participação na compreensão de sua situação. Qual problema é central?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O simples uso de qualquer termo técnico diante do paciente.",
+          "explanation": "Termos técnicos podem ser úteis; a redução da pessoa a objeto é a questão decisiva."
+        },
+        {
+          "id": "b",
+          "text": "A presença de conhecimentos prévios do terapeuta.",
+          "explanation": "Conhecimentos prévios não são proibidos, mas precisam manter abertura ao vivido apresentado."
+        },
+        {
+          "id": "c",
+          "text": "A tentativa de compreender regularidades entre experiências humanas.",
+          "explanation": "Investigar regularidades não exige apagar a singularidade ou a participação da pessoa."
+        },
+        {
+          "id": "d",
+          "text": "A objetivação do paciente, reduzido a portador de propriedades a serem manejadas.",
+          "explanation": "A pessoa deixa de comparecer como interlocutora e como existência singular no encontro clínico."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 6"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q053",
+      "topic": "recusas",
+      "type": "conceitual",
+      "prompt": "Se o terapeuta não é neutro no sentido de exterior ao encontro, qual postura é mais coerente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reconhecer sua participação e interrogar pressupostos, preservando a abertura ao outro.",
+          "explanation": "Estar implicado exige reflexividade e responsabilidade, não abandono de limites profissionais."
+        },
+        {
+          "id": "b",
+          "text": "Assumir que sua experiência pessoal fornece a medida correta para o paciente.",
+          "explanation": "Isso substituiria abertura por imposição do próprio mundo como norma universal."
+        },
+        {
+          "id": "c",
+          "text": "Evitar qualquer pergunta para impedir influência sobre a experiência.",
+          "explanation": "Silêncio absoluto não elimina participação e pode impedir a investigação compartilhada."
+        },
+        {
+          "id": "d",
+          "text": "Tomar toda interpretação como igualmente válida, por ser situada.",
+          "explanation": "Reconhecer situação não dispensa critérios, coerência e atenção ao que se mostra."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 7"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q054",
+      "topic": "recusas",
+      "type": "interpretativa",
+      "prompt": "Qual deslocamento resume o sentido comum das três recusas, sem pretender citar uma frase ausente do roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "De dialogar com o paciente para obter uma descrição totalmente impessoal.",
+          "explanation": "A impessoalidade exaustiva apagaria a dimensão situada e relacional do encontro."
+        },
+        {
+          "id": "b",
+          "text": "De reduzir a pessoa a mecanismos e rótulos para perguntar como se configura seu existir.",
+          "explanation": "Essa é uma síntese didática: muda-se a prioridade para compreender o vivido em suas articulações."
+        },
+        {
+          "id": "c",
+          "text": "De investigar o sofrimento para decidir qual filosofia o paciente deveria seguir.",
+          "explanation": "A clínica não se torna prescrição de uma doutrina filosófica a ser adotada."
+        },
+        {
+          "id": "d",
+          "text": "De considerar o contexto para descobrir uma essência psíquica invariável.",
+          "explanation": "Tal procura recolocaria uma objetivação que o deslocamento pretende problematizar."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 8"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q055",
+      "topic": "recusas",
+      "type": "pratica",
+      "prompt": "Uma equipe valoriza a narrativa do paciente, mas afirma que, no fim, ele é inteiramente explicado por indicadores objetivos. Por que isso tensiona as três recusas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque o relato subjetivo deve eliminar toda informação produzida por outras áreas.",
+          "explanation": "A abertura ao vivido não exige exclusividade nem rejeição do diálogo interdisciplinar."
+        },
+        {
+          "id": "b",
+          "text": "Porque as três recusas são procedimentos independentes sem relação entre si.",
+          "explanation": "O caso evidencia justamente consequências comuns entre redução, interpretação imposta e objetivação."
+        },
+        {
+          "id": "c",
+          "text": "Porque a redução final ao mensurável tende a subordinar o relato, isolar sinais e objetivar a pessoa.",
+          "explanation": "As recusas se articulam: preservar a narrativa só como ilustração não impede a lógica redutora."
+        },
+        {
+          "id": "d",
+          "text": "Porque colher indicadores objetivos sempre impede qualquer escuta fenomenológica.",
+          "explanation": "O conflito está na pretensão de explicação total, não na coleta de dados em si."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questão 7 — As três recusas da psicologia fenomenológico-existencial",
+        "guide": "Perguntas-guia: 9"
+      },
+      "sourceIds": [
+        "roehe",
+        "ratcliffe"
+      ]
+    },
+    {
+      "id": "q056",
+      "topic": "yalom",
+      "type": "conceitual",
+      "prompt": "Quais são as quatro preocupações derradeiras na organização de Yalom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Morte, culpa, adaptação e reconhecimento social.",
+          "explanation": "Culpa e reconhecimento podem ser relevantes, mas não compõem essa classificação de quatro preocupações."
+        },
+        {
+          "id": "b",
+          "text": "Liberdade, prazer, sucesso e pertencimento.",
+          "explanation": "Esses temas podem aparecer na vida, mas a enumeração não corresponde à estrutura do livro."
+        },
+        {
+          "id": "c",
+          "text": "Isolamento, depressão, ansiedade e perda de memória.",
+          "explanation": "Essa lista mistura experiências e categorias clínicas, em vez das preocupações derradeiras."
+        },
+        {
+          "id": "d",
+          "text": "Morte, liberdade, isolamento existencial e ausência de sentido.",
+          "explanation": "Elas nomeiam conflitos ligados a condições da existência, não uma lista de sintomas diagnósticos."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 1"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q057",
+      "topic": "yalom",
+      "type": "conceitual",
+      "prompt": "A preocupação com a morte, em Yalom, envolve sobretudo qual tensão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O desejo de continuar existindo diante do reconhecimento da própria finitude.",
+          "explanation": "A análise não se limita a riscos imediatos; trata da condição de ser mortal."
+        },
+        {
+          "id": "b",
+          "text": "A falta de informações médicas suficientes sobre riscos futuros.",
+          "explanation": "Informações podem importar, mas não eliminam a finitude que sustenta a preocupação existencial."
+        },
+        {
+          "id": "c",
+          "text": "A certeza de que é possível controlar completamente quando se morre.",
+          "explanation": "A busca de controle pode funcionar defensivamente, mas não define o dado da finitude."
+        },
+        {
+          "id": "d",
+          "text": "A impossibilidade de formar vínculos significativos antes da morte.",
+          "explanation": "A finitude pode atravessar os vínculos sem torná-los impossíveis ou destituídos de valor."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 1"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q058",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Uma pessoa tem vínculos próximos, mas percebe que ninguém pode viver suas escolhas e sua morte em seu lugar. Qual dimensão está em foco?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A ausência completa de sentido em toda relação humana.",
+          "explanation": "A não substituibilidade não implica que relações sejam vazias ou sem valor."
+        },
+        {
+          "id": "b",
+          "text": "O isolamento existencial, que não se reduz à ausência de relações.",
+          "explanation": "Vínculos podem ser profundos sem abolir a singularidade e a não substituibilidade da existência."
+        },
+        {
+          "id": "c",
+          "text": "O isolamento interpessoal, demonstrado pela falta de contatos.",
+          "explanation": "A vinheta afirma a presença de contatos e enfatiza um limite distinto da relação."
+        },
+        {
+          "id": "d",
+          "text": "Uma incapacidade de intimidade provada pela percepção de separação.",
+          "explanation": "Reconhecer separação existencial não demonstra por si só incapacidade de intimidade."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 2"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q059",
+      "topic": "yalom",
+      "type": "conceitual",
+      "prompt": "Por que a liberdade pode ser vivida como peso na abordagem de Yalom?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque escolher corretamente elimina definitivamente a incerteza.",
+          "explanation": "Nenhuma escolha oferece por si só garantia total contra ambiguidade e contingência."
+        },
+        {
+          "id": "b",
+          "text": "Porque liberdade significa ausência de qualquer vínculo ou compromisso.",
+          "explanation": "Compromissos podem expressar liberdade assumida; não são automaticamente sua negação."
+        },
+        {
+          "id": "c",
+          "text": "Porque implica participação responsável nas escolhas sem uma estrutura externa que garanta todas as respostas.",
+          "explanation": "Liberdade envolve decidir e responder, não apenas retirar obstáculos ou obter permissões."
+        },
+        {
+          "id": "d",
+          "text": "Porque a pessoa deve controlar todos os acontecimentos de sua vida.",
+          "explanation": "Responsabilidade existencial não equivale a controle absoluto sobre eventos e condições sociais."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 3"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q060",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Alguém alcançou metas profissionais, mas ainda pergunta por que sua vida vale a pena. O caso ajuda a distinguir:",
+      "options": [
+        {
+          "id": "a",
+          "text": "A falta de sentido de qualquer experiência de realização, que é incompatível com ela.",
+          "explanation": "Realizações e perguntas sobre sentido podem coexistir; uma não exclui automaticamente a outra."
+        },
+        {
+          "id": "b",
+          "text": "A ausência de sentido de uma preocupação exclusivamente financeira.",
+          "explanation": "Recursos podem importar, mas a pergunta da vinheta não se esgota em renda ou patrimônio."
+        },
+        {
+          "id": "c",
+          "text": "A falta de metas de um diagnóstico necessário de depressão.",
+          "explanation": "O relato não autoriza diagnóstico e explicita justamente a existência de metas realizadas."
+        },
+        {
+          "id": "d",
+          "text": "A ausência de sentido de uma simples ausência de objetivos concretos.",
+          "explanation": "Uma lista de metas pode estar completa sem oferecer orientação existencial suficiente."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 4"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q061",
+      "topic": "yalom",
+      "type": "interpretativa",
+      "prompt": "As preocupações derradeiras são estágios pelos quais todo paciente passa em ordem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Não; podem coexistir e entrelaçar-se, sem sequência biográfica universal.",
+          "explanation": "A organização do livro por temas não impõe uma cronologia da experiência ou da terapia."
+        },
+        {
+          "id": "b",
+          "text": "Sim; a liberdade só aparece depois de resolver a morte.",
+          "explanation": "Não há resolução definitiva da finitude como requisito para encontrar questões de liberdade."
+        },
+        {
+          "id": "c",
+          "text": "Sim; o isolamento é necessariamente a última etapa terapêutica.",
+          "explanation": "Uma estrutura temática não determina uma etapa final igual para todos."
+        },
+        {
+          "id": "d",
+          "text": "Não; cada caso deve ser explicado pela preocupação que predomina, deixando as demais para outra etapa.",
+          "explanation": "Reconhecer um tema predominante não exige excluir suas articulações com os demais."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 5"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q062",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Após uma perda, uma pessoa evita escolhas importantes e espera que outra decida tudo, dizendo não saber mais para que viver. Qual leitura é mais fértil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tratar a falta de sentido como evidência de que a pessoa não percebe a perda.",
+          "explanation": "A perda pode justamente mobilizar a pergunta pelo sentido, sem contradizê-la."
+        },
+        {
+          "id": "b",
+          "text": "Explorar o entrelaçamento de finitude, responsabilidade e sentido na experiência singular.",
+          "explanation": "A vinheta reúne temas que podem se afetar mutuamente, sem provar uma causa única ou um diagnóstico."
+        },
+        {
+          "id": "c",
+          "text": "Escolher um tema e excluir os demais para manter a classificação de Yalom.",
+          "explanation": "A classificação não exige exclusividade e não substitui a compreensão da situação."
+        },
+        {
+          "id": "d",
+          "text": "Concluir que toda indecisão é causada unicamente pela morte.",
+          "explanation": "A articulação possível de temas não autoriza uma causalidade universal para qualquer indecisão."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 7"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q063",
+      "topic": "yalom",
+      "type": "interpretativa",
+      "prompt": "Qual expectativa terapêutica é compatível com Yalom e com o roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oferecer um sentido universal que o terapeuta escolhe para o paciente.",
+          "explanation": "Isso substituiria o trabalho singular por imposição de uma resposta pronta."
+        },
+        {
+          "id": "b",
+          "text": "Eliminar toda ansiedade antes de retomar compromissos cotidianos.",
+          "explanation": "Viver não depende de abolir toda ansiedade; o cuidado pode transformar sua relação com ela."
+        },
+        {
+          "id": "c",
+          "text": "Ampliar modos de lidar com conflitos existenciais e reduzir defesas restritivas e sofrimento evitável.",
+          "explanation": "Transformar a relação com os dados da existência não promete removê-los nem garante resultados idênticos."
+        },
+        {
+          "id": "d",
+          "text": "Tornar a pessoa imune à consciência da finitude e da separação.",
+          "explanation": "Imunidade definitiva não é uma finalidade coerente com o reconhecimento dos dados existenciais."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Yalom, 6"
+      },
+      "sourceIds": [
+        "yalom"
+      ]
+    },
+    {
+      "id": "q064",
+      "topic": "yalom",
+      "type": "conceitual",
+      "prompt": "No uso filosófico do roteiro, o que torna a angústia ontológica estrutural?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ela corresponde obrigatoriamente a um transtorno presente em todas as pessoas.",
+          "explanation": "Uma condição ontológica não é uma categoria diagnóstica universal."
+        },
+        {
+          "id": "b",
+          "text": "Ela é produzida exclusivamente por uma defesa aprendida na infância.",
+          "explanation": "Isso a torna derivada de um mecanismo particular, invertendo a distinção do roteiro."
+        },
+        {
+          "id": "c",
+          "text": "Ela se define por ultrapassar um limiar numérico de intensidade.",
+          "explanation": "O critério proposto é sua relação com o existir, não apenas uma medida de intensidade."
+        },
+        {
+          "id": "d",
+          "text": "Ela se refere à condição de existir diante de finitude, possibilidade e ausência de garantias.",
+          "explanation": "Estrutural não quer dizer sofrimento intenso constante, mas possibilidade enraizada na condição existencial."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 8–9"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q065",
+      "topic": "yalom",
+      "type": "conceitual",
+      "prompt": "Como o roteiro permite compreender a angústia neurótica em relação à ontológica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como uma forma derivada ligada a modos defensivos e restritivos de lidar com conflitos existenciais.",
+          "explanation": "A formulação aponta uma relação possível entre enfrentamento e defesa, sem explicar toda psicopatologia por uma causa única."
+        },
+        {
+          "id": "b",
+          "text": "Como o fundamento ontológico do qual a angústia existencial é uma versão fraca.",
+          "explanation": "Isso inverte a assimetria entre condição estrutural e configuração derivada."
+        },
+        {
+          "id": "c",
+          "text": "Como uma experiência definida somente por ser mais intensa que a ontológica.",
+          "explanation": "Intensidade importa clinicamente, mas não distingue sozinha as duas categorias conceituais."
+        },
+        {
+          "id": "d",
+          "text": "Como o efeito inevitável de qualquer reconhecimento da própria finitude.",
+          "explanation": "Reconhecer finitude não produz necessariamente uma resposta neurótica."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 10–12"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q066",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Ao perceber a incerteza de escolher, uma pessoa evita progressivamente estudos, trabalho e vínculos para nunca se expor a decisões. O que merece investigação?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Como a intensidade do desconforto basta para distinguir angústia ontológica e neurótica.",
+          "explanation": "A relação defensiva e a restrição do viver são decisivas na análise proposta, não só o grau de desconforto."
+        },
+        {
+          "id": "b",
+          "text": "Como a tentativa defensiva de eliminar a incerteza pode estreitar a vida e ampliar o sofrimento.",
+          "explanation": "A vinheta ilustra uma hipótese existencial de restrição defensiva; isoladamente não estabelece diagnóstico."
+        },
+        {
+          "id": "c",
+          "text": "Como o reconhecimento de liberdade determina necessariamente uma doença.",
+          "explanation": "Não há passagem necessária entre consciência de liberdade e transtorno."
+        },
+        {
+          "id": "d",
+          "text": "Como a suspensão de toda atividade resolve a condição ontológica de escolher.",
+          "explanation": "Evitar atividades não elimina a existência situada nem as consequências da própria evitação."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 10–11"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q067",
+      "topic": "yalom",
+      "type": "interpretativa",
+      "prompt": "Qual afirmação preserva a assimetria entre angústia ontológica e neurótica?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A angústia ontológica é consequência de toda defesa neurótica.",
+          "explanation": "Essa frase faz o estrutural derivar necessariamente do derivado."
+        },
+        {
+          "id": "b",
+          "text": "Ambas são apenas nomes para níveis baixo e alto da mesma escala.",
+          "explanation": "A distinção proposta é estrutural e relacional, não apenas quantitativa."
+        },
+        {
+          "id": "c",
+          "text": "Trabalhar uma configuração neurótica não elimina as condições existenciais às quais a pessoa responde.",
+          "explanation": "A clínica pode modificar defesas e sofrimento sem abolir finitude, escolha e contingência."
+        },
+        {
+          "id": "d",
+          "text": "A melhora terapêutica fornece uma segurança existencial estável, livre de novas questões sobre finitude.",
+          "explanation": "Melhora não garante uma vida imune às condições que podem voltar a suscitar questões existenciais."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 12–13"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q068",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Um terapeuta propõe compreender a angústia e ampliar possibilidades, mas mantém atenção ao sofrimento e à necessidade de cuidado. Como avaliar a postura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ela contradiz a abordagem, pois qualquer alívio encobre a existência.",
+          "explanation": "A perspectiva existencial não exige conservar sofrimento evitável como prova de autenticidade."
+        },
+        {
+          "id": "b",
+          "text": "Ela só é coerente se abandonar toda avaliação clínica.",
+          "explanation": "Reconhecer o vivido não torna avaliação e cuidado desnecessários."
+        },
+        {
+          "id": "c",
+          "text": "Ela transforma a angústia ontológica em doença por admitir sofrimento.",
+          "explanation": "Levar o sofrimento a sério não equivale a patologizar toda condição existencial."
+        },
+        {
+          "id": "d",
+          "text": "Ela distingue acolher a dimensão existencial de glorificar ou negligenciar o sofrimento.",
+          "explanation": "Transformar a relação com a angústia é compatível com aliviar sofrimento e reconhecer necessidades clínicas."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 14"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q069",
+      "topic": "yalom",
+      "type": "interpretativa",
+      "prompt": "Qual formulação expressa melhor a tarefa clínica indicada pela assimetria do roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Não eliminar a condição de angústia, mas transformar a relação com ela e com as restrições defensivas.",
+          "explanation": "Trata-se de ampliar possibilidades de viver, sem prometer a remoção dos dados da existência."
+        },
+        {
+          "id": "b",
+          "text": "Não compreender a experiência, mas substituir toda pergunta existencial por metas práticas.",
+          "explanation": "Metas podem ajudar, mas não substituem necessariamente a compreensão do conflito vivido."
+        },
+        {
+          "id": "c",
+          "text": "Não reduzir defesas, mas estabilizá-las para que nenhuma incerteza seja percebida.",
+          "explanation": "Defesas rígidas podem estreitar a vida; a promessa de ocultar toda incerteza contraria o propósito descrito."
+        },
+        {
+          "id": "d",
+          "text": "Não considerar a singularidade, mas ensinar a mesma resposta às quatro preocupações.",
+          "explanation": "As preocupações são comuns, mas seu modo de aparecer e de ser enfrentado não é idêntico em todos."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          4
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 13"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q070",
+      "topic": "yalom",
+      "type": "pratica",
+      "prompt": "Duas pessoas relatam angústia igualmente intensa: uma consegue conversar e reorganizar escolhas; outra restringe cada vez mais sua vida para evitar o tema. O que o contraste permite investigar?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A certeza de que a segunda pessoa tem uma categoria diagnóstica específica.",
+          "explanation": "Um contraste didático não fornece dados suficientes para diagnóstico nosológico."
+        },
+        {
+          "id": "b",
+          "text": "Modos diferentes de relação com a angústia, sem classificá-las apenas pela intensidade.",
+          "explanation": "A abertura ou o fechamento defensivo pode ser relevante; a vinheta não dispensa avaliação individual."
+        },
+        {
+          "id": "c",
+          "text": "Uma diferença conceitual que pode ser definida exclusivamente pelo mesmo escore de intensidade.",
+          "explanation": "Se a intensidade é igual, ela não explica sozinha a diferença de relação apresentada."
+        },
+        {
+          "id": "d",
+          "text": "A prova de que a primeira pessoa não experimenta angústia verdadeira.",
+          "explanation": "Capacidade de enfrentamento não torna a experiência menos real."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          4,
+          5
+        ],
+        "section": "Questões 8 e 9 — Yalom, angústia ontológica e neurótica",
+        "guide": "Perguntas-guia: Angústia, 10–14; teste b"
+      },
+      "sourceIds": [
+        "yalom",
+        "may"
+      ]
+    },
+    {
+      "id": "q071",
+      "topic": "husserl",
+      "type": "conceitual",
+      "prompt": "No itinerário husserliano, o lema 'às coisas mesmas' orienta a:",
+      "options": [
+        {
+          "id": "a",
+          "text": "Confirmar a teoria mais coerente antes de observar a experiência.",
+          "explanation": "Coerência teórica não substitui a exigência de interrogar o que se mostra."
+        },
+        {
+          "id": "b",
+          "text": "Registrar sensações isoladas sem examinar suas relações intencionais.",
+          "explanation": "A descrição não se reduz a um inventário de dados sensoriais desconectados."
+        },
+        {
+          "id": "c",
+          "text": "Examinar como os fenômenos se dão, evitando que teorias prévias substituam sua descrição.",
+          "explanation": "O retorno é ao aparecer e às suas estruturas, não à repetição de explicações recebidas."
+        },
+        {
+          "id": "d",
+          "text": "Recuperar objetos físicos totalmente independentes de qualquer modo de aparecimento.",
+          "explanation": "A fenomenologia investiga a doação do objeto e sua correlação com a experiência, não um acesso sem aparecer."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 1"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q072",
+      "topic": "husserl",
+      "type": "conceitual",
+      "prompt": "O que caracteriza a atitude natural no contexto metodológico do roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Suspender toda tomada de posição sobre a existência do mundo.",
+          "explanation": "Essa suspensão caracteriza a epoché, não a atitude da qual ela se distingue."
+        },
+        {
+          "id": "b",
+          "text": "Descrever a correlação intencional após a redução transcendental.",
+          "explanation": "A descrição reduzida exige uma mudança de atitude, não é o pressuposto natural inicial."
+        },
+        {
+          "id": "c",
+          "text": "Variar imaginativamente um exemplo em busca de sua estrutura essencial.",
+          "explanation": "Essa operação eidética não define a atitude cotidiana que toma o mundo como existente."
+        },
+        {
+          "id": "d",
+          "text": "Viver tomando a existência do mundo como pressuposto não problematizado.",
+          "explanation": "O mundo é aceito como simplesmente aí; isso não constitui, por si, uma doença ou erro cotidiano."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 2"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q073",
+      "topic": "husserl",
+      "type": "interpretativa",
+      "prompt": "O que a epoché suspende?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A tomada de posição natural sobre a existência do mundo como fundamento não examinado.",
+          "explanation": "Suspender o uso dessa tese permite investigar a experiência; não equivale a provar que o mundo não existe."
+        },
+        {
+          "id": "b",
+          "text": "A possibilidade de qualquer experiência do mundo durante a investigação.",
+          "explanation": "O mundo continua aparecendo e torna-se tema em seus modos de doação."
+        },
+        {
+          "id": "c",
+          "text": "A confiança na experiência para substituí-la por uma hipótese causal.",
+          "explanation": "A operação abre a investigação descritiva, não troca a experiência por uma causa pressuposta."
+        },
+        {
+          "id": "d",
+          "text": "A existência do mundo, que passa a ser negada como ilusão.",
+          "explanation": "A epoché põe entre parênteses a tese, sem convertê-la em negação metafísica."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 3"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q074",
+      "topic": "husserl",
+      "type": "conceitual",
+      "prompt": "Como distinguir epoché e redução fenomenológica, no esquema didático do roteiro?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A epoché escolhe uma teoria; a redução aplica essa teoria a casos.",
+          "explanation": "A descrição busca interrogar pressupostos, não apenas aplicar um modelo previamente adotado."
+        },
+        {
+          "id": "b",
+          "text": "A epoché suspende a tese natural; a redução redireciona o olhar para a correlação entre experiência e aparecimento.",
+          "explanation": "São momentos articulados de mudança de atitude, não duas explicações causais concorrentes."
+        },
+        {
+          "id": "c",
+          "text": "A epoché elimina o objeto; a redução restaura sua existência física.",
+          "explanation": "O objeto não é destruído nem recuperado; muda a atitude investigativa em relação à sua doação."
+        },
+        {
+          "id": "d",
+          "text": "A epoché classifica relatos; a redução calcula sua frequência.",
+          "explanation": "Classificação e cálculo não definem essas operações fenomenológicas."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 3–4"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q075",
+      "topic": "husserl",
+      "type": "pratica",
+      "prompt": "Alguém percebe uma casa, depois a recorda e depois a imagina reformada. O que interessa à análise intencional?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Qual ato tem maior valor explicativo para a causa material da casa.",
+          "explanation": "A análise intencional trata da relação e do modo de doação, não prioritariamente da origem material do objeto."
+        },
+        {
+          "id": "b",
+          "text": "Qual modo de consciência elimina toda referência a um objeto.",
+          "explanation": "Os atos descritos são consciência de algo; sua diferença não suprime a correlação intencional."
+        },
+        {
+          "id": "c",
+          "text": "Como o objeto é visado em modos distintos de ato, com diferentes maneiras de se dar.",
+          "explanation": "Perceber, recordar e imaginar não são equivalentes, ainda quando se referem à mesma casa."
+        },
+        {
+          "id": "d",
+          "text": "Qual ato reproduz com mais fidelidade um conteúdo mental que permanece idêntico nos três casos.",
+          "explanation": "O modo de doação muda entre perceber, lembrar e imaginar; a análise não pressupõe uma cópia interna invariável."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 5"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q076",
+      "topic": "husserl",
+      "type": "conceitual",
+      "prompt": "O que diferencia a variação eidética de uma generalização estatística?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ela seleciona a característica que aparece no maior número de relatos.",
+          "explanation": "Frequência empírica pode orientar pesquisas, mas não constitui por si só necessidade eidética."
+        },
+        {
+          "id": "b",
+          "text": "Ela calcula a média dos atributos para definir o exemplo ideal.",
+          "explanation": "Uma média descreve distribuição de dados e não o limite estrutural do fenômeno."
+        },
+        {
+          "id": "c",
+          "text": "Ela elimina exemplos raros até obter uma descrição homogênea.",
+          "explanation": "Excluir variações inconvenientes não demonstra o que pode ou não variar sem perda do fenômeno."
+        },
+        {
+          "id": "d",
+          "text": "Ela varia imaginativamente um exemplo para investigar o que é necessário à sua estrutura.",
+          "explanation": "A necessidade eidética não se identifica à propriedade mais frequente numa amostra observada."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 6"
+      },
+      "sourceIds": [
+        "husserl",
+        "husserl-eidetica"
+      ]
+    },
+    {
+      "id": "q077",
+      "topic": "husserl",
+      "type": "pratica",
+      "prompt": "Ao variar imaginativamente um fenômeno, uma pesquisadora pergunta: 'Se retiro este traço, ainda posso reconhecê-lo como fenômeno desse tipo?'. O que ela procura?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uma invariante cuja retirada alteraria a estrutura reconhecida do fenômeno.",
+          "explanation": "A pergunta explora necessidade estrutural dentro do campo de variações, não mero hábito classificatório."
+        },
+        {
+          "id": "b",
+          "text": "A característica mais apreciada pelas pessoas que relatam a experiência.",
+          "explanation": "Preferência dos participantes é um dado possível, mas não equivale à essência buscada."
+        },
+        {
+          "id": "c",
+          "text": "A propriedade que aparece primeiro na lembrança pessoal da pesquisadora.",
+          "explanation": "Saliência subjetiva ou ordem de lembrança não estabelece necessidade eidética."
+        },
+        {
+          "id": "d",
+          "text": "Um atributo comum por coincidência a todos os casos já coletados.",
+          "explanation": "Uma coincidência empírica não basta para demonstrar que o atributo não pode variar."
+        }
+      ],
+      "correctOptionId": "a",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 6–7"
+      },
+      "sourceIds": [
+        "husserl",
+        "husserl-eidetica"
+      ]
+    },
+    {
+      "id": "q078",
+      "topic": "husserl",
+      "type": "interpretativa",
+      "prompt": "Por que o roteiro apresenta epoché, redução e variação eidética nessa ordem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Porque cada etapa cancela integralmente os resultados da anterior.",
+          "explanation": "As operações se articulam; não são anulações sucessivas do trabalho já realizado."
+        },
+        {
+          "id": "b",
+          "text": "Porque, nesse percurso, suspender pressupostos abre a descrição cuja estrutura será interrogada por variações.",
+          "explanation": "É uma ordenação didática da análise proposta, não uma regra universal contra toda eidética fora da redução."
+        },
+        {
+          "id": "c",
+          "text": "Porque toda variação de essências em qualquer ciência exige previamente redução transcendental.",
+          "explanation": "Essa universalização ultrapassa o roteiro e ignora que investigação eidética e redução transcendental são distintas."
+        },
+        {
+          "id": "d",
+          "text": "Porque a epoché já fornece o eidos completo, e as etapas seguintes só o ilustram.",
+          "explanation": "Suspender a tese natural não entrega automaticamente todas as estruturas essenciais."
+        }
+      ],
+      "correctOptionId": "b",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 8; teste a"
+      },
+      "sourceIds": [
+        "husserl",
+        "husserl-eidetica"
+      ]
+    },
+    {
+      "id": "q079",
+      "topic": "husserl",
+      "type": "pratica",
+      "prompt": "Um pesquisador diz fazer redução fenomenológica, mas toma sem exame uma teoria causal como explicação definitiva de cada relato. Qual é a tensão?",
+      "options": [
+        {
+          "id": "a",
+          "text": "O problema é não ter produzido uma quantidade suficiente de explicações causais.",
+          "explanation": "Acumular causas não resolve a falta de mudança de atitude descritiva."
+        },
+        {
+          "id": "b",
+          "text": "A redução deveria confirmar uma teoria mais simples antes da entrevista.",
+          "explanation": "Trocar a teoria por outra não corrige a imposição prévia de um esquema sobre o fenômeno."
+        },
+        {
+          "id": "c",
+          "text": "A teoria funciona como pressuposto que dirige de antemão o que deveria ser descrito.",
+          "explanation": "A mudança de atitude requer suspender a validade automática dessas explicações durante a análise do aparecer."
+        },
+        {
+          "id": "d",
+          "text": "A pesquisa é inválida apenas porque o pesquisador possui conhecimentos prévios.",
+          "explanation": "Não se exige uma mente sem conhecimentos; exige-se examinar seu uso e seus pressupostos."
+        }
+      ],
+      "correctOptionId": "c",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 3–4; teste b"
+      },
+      "sourceIds": [
+        "husserl"
+      ]
+    },
+    {
+      "id": "q080",
+      "topic": "husserl",
+      "type": "interpretativa",
+      "prompt": "No deslocamento para a Daseinsanalyse de Binswanger e Boss, o que se preserva e o que muda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Preserva-se o sujeito isolado; substitui-se a descrição por classificação biológica.",
+          "explanation": "O ser-no-mundo questiona justamente o isolamento do sujeito e não exige esse biologismo."
+        },
+        {
+          "id": "b",
+          "text": "Preserva-se o método sem mudanças; troca-se apenas o nome de consciência por Dasein.",
+          "explanation": "Há um deslocamento filosófico e clínico relevante, não mera substituição terminológica."
+        },
+        {
+          "id": "c",
+          "text": "Preserva-se a busca de essências; abandona-se o compromisso com o que aparece na experiência.",
+          "explanation": "O roteiro destaca continuidade da exigência descritiva, apesar da transformação de seu horizonte."
+        },
+        {
+          "id": "d",
+          "text": "Preserva-se a exigência de descrição; desloca-se o foco para modos concretos de ser-no-mundo sob inspiração heideggeriana.",
+          "explanation": "As propostas dos dois autores diferem, mas não se reduzem à repetição da redução transcendental husserliana."
+        }
+      ],
+      "correctOptionId": "d",
+      "pdf": {
+        "pages": [
+          5
+        ],
+        "section": "Questão 10 — Husserl e o itinerário metodológico",
+        "guide": "Perguntas-guia: 9; teste c"
+      },
+      "sourceIds": [
+        "husserl",
+        "heidegger-ser",
+        "roehe",
+        "daseinsanalyse"
+      ]
+    }
+  ]
+}
