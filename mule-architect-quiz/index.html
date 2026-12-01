@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Three independent MuleSoft Architect practice exams with 30 original questions, answer explanations and spoken prompts.">
+<meta name="description" content="Five independent MuleSoft Architect practice exams with 50 original questions, answer explanations and spoken prompts.">
 <title>MuleSoft Architect · Interview Lab</title>
 <style>
 :root{color-scheme:light;font: 100%/1.55 system-ui,sans-serif;--ink:#201438;--muted:#55486c;--violet:#6422d7;--line:#d7ccec;--soft:#eee7fc;--white:#fff}
@@ -23,7 +23,7 @@ footer{text-align:center;color:var(--muted);padding:18px 0 24px;font-size:.88rem
   <section class="hero" aria-labelledby="title">
     <h1 id="title" tabindex="-1">MuleSoft Architect</h1>
     <p class="subtitle">First call screening practice</p>
-    <div class="meta">3 exams · 10 questions each · English</div>
+    <div class="meta">5 exams · 10 questions each · English</div>
   </section>
   <div class="grid">
     <section class="panel">
@@ -462,12 +462,294 @@ const bank = [
       "Latency breakdown and correlated traces can locate a slow downstream call or queue. CPU alone cannot distinguish external wait time from other bottlenecks.",
       "Which percentile and time window would you use for an alert?",
       "https://docs.mulesoft.com/monitoring/"
+    ],
+    [
+      "JWT trust boundaries",
+      "Two APIs trust the same identity provider and accept tokens signed with the same key. A token issued for API A must be rejected by API B. What should API B enforce?",
+      [
+        "Validate the signature and require API B as an audience, alongside issuer and expiry checks",
+        "Validate the signature only because both APIs use the same key",
+        "Require the client ID to match the token subject",
+        "Accept any token with an expiry in the future"
+      ],
+      0,
+      "Signature validation establishes integrity. An audience check ensures the token was issued for the intended recipient, even when multiple APIs trust the same issuer.",
+      "How would you handle key rotation without accepting an untrusted signing key?",
+      "https://docs.mulesoft.com/mule-gateway/policies-included-jwt-validation"
+    ],
+    [
+      "Burst protection",
+      "Clients have a legitimate hourly quota, but synchronized bursts can overwhelm a downstream system in seconds. Which change directly addresses the short-term burst?",
+      [
+        "Raise the hourly SLA quota and alert on 429 responses",
+        "Add a Spike Control policy sized to backend capacity and keep the hourly SLA policy",
+        "Cache the gateway's authorization decisions longer",
+        "Scale the gateway without changing downstream traffic limits"
+      ],
+      1,
+      "Spike Control limits traffic over short windows. The hourly per-client quota still controls entitlement over a longer period.",
+      "How would you choose the window and test traffic near its boundaries?",
+      "https://docs.mulesoft.com/mule-gateway/policies-included-spike-control"
+    ],
+    [
+      "Contract validation",
+      "An inbound order conforms to the RAML schema, but the requested delivery date conflicts with the customer's service agreement. Where should that rule be enforced?",
+      [
+        "In Exchange asset metadata",
+        "In the contract mock before deploying the real implementation",
+        "In the application’s business logic after contract validation",
+        "In APIkit routing alone"
+      ],
+      2,
+      "APIkit can validate requests against the API contract. A rule that depends on customer-specific state belongs in business logic.",
+      "What HTTP error and response body would you return for that conflict?",
+      "https://docs.mulesoft.com/apikit/latest/apikit-4-for-rest"
+    ],
+    [
+      "Partner certificates",
+      "A CloudHub 2.0 private-space API must require a trusted client certificate at ingress. What configuration addresses this?",
+      [
+        "Install only the server certificate and enable ordinary HTTPS",
+        "Store the partner certificate in Exchange as documentation",
+        "Restrict the HTTP method in API Manager",
+        "Enable mutual TLS in the private-space TLS context and configure the partner trust chain"
+      ],
+      3,
+      "Mutual TLS adds client certificate verification to server authentication. The ingress needs the appropriate trust material to validate the partner certificate.",
+      "How would you rotate the partner certificate while avoiding downtime?",
+      "https://docs.mulesoft.com/cloudhub-2/ch2-private-space-about"
+    ],
+    [
+      "Migration and egress",
+      "A backend allows only the old CloudHub deployment’s outbound IPs. The replacement runs in a CloudHub 2.0 private space and uses a different outbound NAT. What should happen before cutover?",
+      [
+        "Add the new outbound NAT IPs to the backend allowlist and validate connectivity from the new deployment",
+        "Add only the new API’s inbound DNS records to the backend allowlist",
+        "Switch traffic and wait for the old outbound addresses to expire",
+        "Copy the old application name so its egress identity follows it"
+      ],
+      0,
+      "The backend sees the source IP of the outbound NAT on that route. Keeping both sets allowed during the transition supports controlled cutover and rollback.",
+      "How would you confirm which source IP the backend actually observes?",
+      "https://docs.mulesoft.com/cloudhub-2/ch2-migration-troubleshoot"
+    ],
+    [
+      "Automated deployment identity",
+      "A CI pipeline deploys Mule apps to CloudHub 2.0. The platform team needs a machine identity with scoped deployment access. What fits?",
+      [
+        "Store a platform administrator’s personal password in the pipeline",
+        "Use an Anypoint Connected App with client credentials and only the required scopes",
+        "Grant CI access to an API consumer SLA contract",
+        "Reuse the application's inbound gateway credentials"
+      ],
+      1,
+      "A Connected App provides a machine identity for supported deployment tooling. Scopes and environmental access should match the pipeline's duties.",
+      "How would you separate identities for staging and production?",
+      "https://docs.mulesoft.com/mule-runtime/latest/deploy-to-cloudhub-2"
+    ],
+    [
+      "API availability",
+      "Consumers report that an important HTTPS endpoint fails intermittently, while Runtime Manager still shows the application running. Which signal would best verify consumer-facing availability?",
+      [
+        "A count of healthy Mule replicas alone",
+        "A check that the API specification can be downloaded",
+        "An Anypoint API Functional Monitoring test that exercises the endpoint and asserts its response",
+        "An alarm based only on build duration"
+      ],
+      2,
+      "Synthetic API requests verify behavior at the endpoint over time. A healthy process can still serve failing requests or depend on an unavailable service.",
+      "What authentication and test data would you use for a safe production check?",
+      "https://docs.mulesoft.com/api-functional-monitoring/"
+    ],
+    [
+      "Listener error contract",
+      "A Mule HTTP API must return a structured 503 when a transient dependency error reaches the top-level flow error handler. Which configuration is appropriate?",
+      [
+        "Use the Listener default error response and assume database errors become 503",
+        "Set the status only in the Listener success response while propagating the error",
+        "Transform the error payload after the failed processor on the normal path",
+        "Propagate the failure and configure the HTTP Listener error response to use the mapped status and body"
+      ],
+      3,
+      "The HTTP Listener has an error response for failed flow execution. Explicit mapping lets the API expose a stable contract without leaking connector-specific details.",
+      "Which error metadata should stay in internal logs?",
+      "https://docs.mulesoft.com/http-connector/latest/http-listener-ref"
+    ],
+    [
+      "Rolling migration compatibility",
+      "During a rolling update, old and new replicas share a database. The new artifact expects a renamed column. Which sequence reduces release risk?",
+      [
+        "Add the new schema compatibly, migrate data and application versions, then remove the old column once safe",
+        "Rename the column first so older replicas immediately fail on stale code",
+        "Deploy the new replicas and drop the old column before backfilling",
+        "Switch to a rolling update and assume database changes are automatically rolled back"
+      ],
+      0,
+      "A rolling release can run both versions together. A staged schema change preserves compatibility during overlap and creates a rollback window.",
+      "How would you detect when the old column is safe to remove?",
+      "https://docs.mulesoft.com/cloudhub-2/ch2-deploy-private-space"
+    ],
+    [
+      "Runtime Fabric ownership",
+      "A Runtime Fabric cluster runs out of schedulable capacity. Increasing the application replica count leaves new replicas pending. What should the operator investigate first?",
+      [
+        "Increase the number of API Manager policies to redistribute compute",
+        "Check Kubernetes scheduling events and available node capacity against the requested resources and constraints",
+        "Republish the app to Exchange so Kubernetes can ignore its resource requests",
+        "Change the Java version before checking the cluster"
+      ],
+      1,
+      "Runtime Fabric workloads depend on available and eligible Kubernetes capacity. Scheduling events can distinguish exhausted resources from constraints such as placement rules.",
+      "Which metrics would justify adding nodes versus changing replica resource requests?",
+      "https://docs.mulesoft.com/runtime-fabric/latest/"
+    ],
+    [
+      "Exchange routing",
+      "A producer gets a successful publish response from an Anypoint MQ exchange. The consumer sees nothing, and all queue bindings have routing rules. What should you verify first?",
+      [
+        "Assume a successful publish means every bound queue received the message",
+        "Look only at the consumer’s acknowledgement timeout",
+        "Check whether the published message attributes match a queue binding rule",
+        "Check the consumer DLQ for a message that never entered its queue"
+      ],
+      2,
+      "The broker can accept a publish to an exchange even when no routing rule matches. A queue's redelivery and DLQ settings apply only after a message enters that queue.",
+      "How would you detect and investigate unmatched events?",
+      "https://docs.mulesoft.com/mq/mq-routing-rules"
+    ],
+    [
+      "Acknowledgement timeout",
+      "A worker acknowledges messages manually after a long-running operation. The broker redelivers a message while the first worker is still busy, and the old ACK token fails. What best explains this?",
+      [
+        "The queue changed from standard to FIFO while the consumer was processing",
+        "Manual acknowledgement prevents reuse of a message business key",
+        "The delivery succeeds only if the original worker uses a different message ID for its ACK",
+        "The acknowledgement timeout expired before the ACK, so the message became available for redelivery and the old token expired"
+      ],
+      3,
+      "The broker holds the message in flight for a limited time. Tune that timeout for expected processing and keep the side effect idempotent to handle redelivery safely.",
+      "How would you handle work that can outlast any practical acknowledgement timeout?",
+      "https://docs.mulesoft.com/anypoint-mq-connector/3.x/anypoint-mq-ack"
+    ],
+    [
+      "Prefetch and timing",
+      "An MQ subscriber needs predictable acknowledgement timeout behavior, but messages spend substantial time in a local prefetch buffer. Which change addresses this?",
+      [
+        "Use polling for this subscriber if the configured timeout must be honored predictably",
+        "Increase the prefetch buffer to eliminate wait time",
+        "Use immediate acknowledgement while keeping broker redelivery after processing failures",
+        "Read the acknowledgement timeout from the payload and change it after receiving the message"
+      ],
+      0,
+      "The subscriber can extend the acknowledgement expiry for prefetched messages nearing timeout while buffered. Use polling when that prefetch behavior conflicts with the requirement.",
+      "What throughput trade-off would you measure when switching to polling?",
+      "https://docs.mulesoft.com/anypoint-mq-connector/3.x/anypoint-mq-listener"
+    ],
+    [
+      "Partial failure across routes",
+      "In Scatter-Gather, account data is required and recommendations are optional. How should a transient recommendations outage be contained?",
+      [
+        "Catch every composite error at the flow level and return an empty response",
+        "Handle the expected error inside the optional route and return a defined fallback result",
+        "Use On Error Propagate inside the optional route and expect Scatter-Gather to treat it as successful",
+        "Ignore the aggregate outcome and assume the other route’s payload is the final response"
+      ],
+      1,
+      "An unhandled route failure can produce a composite routing error. A route-local fallback preserves required results while making the optional dependency's failure explicit.",
+      "How would you monitor fallback frequency without making customers wait for a long timeout?",
+      "https://docs.mulesoft.com/mule-runtime/latest/scatter-gather-concept"
+    ],
+    [
+      "Concurrent variable updates",
+      "A developer uses Parallel For Each and updates the same variable in each iteration to accumulate results. Which design is reliable?",
+      [
+        "Use the same variable and assume the last input item wins",
+        "Set the variable before the scope and rely on mutations from each iteration being shared",
+        "Use the scope’s collected iteration outputs and aggregate them after the scope",
+        "Lower maxConcurrency to one and rely on shared variable updates"
+      ],
+      2,
+      "Parallel For Each isolates variable changes by iteration. Build each iteration's output and aggregate the resulting collection outside the scope.",
+      "How would you represent per-item failures in the aggregated response?",
+      "https://docs.mulesoft.com/mule-runtime/latest/parallel-foreach-scope"
+    ],
+    [
+      "Connector output",
+      "An enrichment call returns a customer record, but the flow must retain the incoming order payload and access the customer separately. Which mechanism fits?",
+      [
+        "Overwrite the payload and assume Mule restores the previous payload at the next processor",
+        "Write the response to the default Object Store and look it up by thread ID",
+        "Set the operation’s response as an HTTP Listener attribute",
+        "Set a target variable on the supported connector operation for its output"
+      ],
+      3,
+      "A target variable captures a supported operation’s output while the next processor receives the original message. Downstream steps can access the captured data in vars.",
+      "When would you set targetValue instead of taking the default output payload?",
+      "https://docs.mulesoft.com/mule-runtime/latest/target-variables"
+    ],
+    [
+      "Repeatable streams",
+      "Two processors need to read the same large input stream. What preserves rereadability while controlling in-memory buffering on a target that supports it?",
+      [
+        "Use a repeatable file-store streaming strategy and size temporary storage for peak concurrency",
+        "Use non-repeatable streaming and assume each processor gets an independent cursor",
+        "Convert the whole stream to a string before both reads",
+        "Raise the in-memory buffer without bounding concurrent requests"
+      ],
+      0,
+      "A repeatable file-store strategy can buffer beyond its memory threshold to disk. Capacity testing still needs to account for temporary storage and I/O.",
+      "When would redesigning the flow to consume the input once be preferable?",
+      "https://docs.mulesoft.com/mule-runtime/latest/streaming-about"
+    ],
+    [
+      "Connector versus operation retries",
+      "A connector can reconnect after a broken connection, but an HTTP write times out after the request may already have reached the backend. What makes repeating the write safe?",
+      [
+        "Turn on reconnect forever and assume that guarantees one write",
+        "Use an idempotency key that the backend enforces and define a bounded operation retry policy",
+        "Retry with a new business key for every attempt",
+        "Treat the timeout as proof that the backend did not commit"
+      ],
+      1,
+      "Reestablishing connectivity does not resolve an ambiguous business outcome. An idempotent write boundary allows repeated attempts to converge on one result.",
+      "What fallback would you use if the backend cannot honor an idempotency key?",
+      "https://docs.mulesoft.com/mule-runtime/latest/until-successful-scope"
+    ],
+    [
+      "Reliable event publication",
+      "A Mule flow commits an order to a database and separately publishes an event. The process can crash between those operations. What closes that gap without a distributed transaction?",
+      [
+        "Publish after commit and assume broker acknowledgements cover the crash gap",
+        "Publish first and assume a database rollback recalls the event",
+        "Persist an outbox record in the same database transaction and relay it to the broker with idempotent processing",
+        "Run both calls in parallel to reduce the gap"
+      ],
+      2,
+      "An outbox makes business data and publication intent durable together. A relay retries publishing, and consumers handle potential duplicates if the relay crashes after publishing.",
+      "What would you monitor to detect a growing outbox backlog?",
+      "https://docs.mulesoft.com/mule-runtime/latest/transaction-management"
+    ],
+    [
+      "Streaming upload design",
+      "A large synchronous upload crosses a CloudHub 2.0 ingress timeout even though smaller files work. The client can support chunking and job status. Which redesign addresses the failure mode?",
+      [
+        "Increase Until Successful retries on the full HTTP request",
+        "Send a success response before persisting any client data",
+        "Convert the complete upload into a single in-memory string",
+        "Accept resumable chunks or direct uploads to durable storage, then start a tracked asynchronous processing job"
+      ],
+      3,
+      "Chunking or direct durable uploads separates data transfer from long-running processing. A tracked job gives clients a way to discover completion or failure after the request returns.",
+      "How would you validate checksums and resume an interrupted upload?",
+      "https://docs.mulesoft.com/cloudhub-2/ps-config-advanced"
     ]
   ];
 const exams = [
   {name: "Architecture foundations", scope: "API-led design, runtime and reliability"},
   {name: "Design and delivery", scope: "Contracts, security, testing and deployment"},
-  {name: "Resilience and operations", scope: "Messaging, failure recovery and capacity"}
+  {name: "Resilience and operations", scope: "Messaging, failure recovery and capacity"},
+  {name: "Platform architecture and cutover", scope: "Gateway, networking and production releases"},
+  {name: "Advanced integration patterns", scope: "Message delivery, concurrency and data consistency"}
 ];
 const perExam = 10;
 const app = document.querySelector("#app");
