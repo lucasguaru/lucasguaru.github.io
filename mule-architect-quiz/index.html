@@ -143,7 +143,7 @@ const bank = [
     ],
     [
       "Error handling",
-      "A Try scope catches DB:CONNECTIVITY. Its enclosing flow must handle the operation as failed. Which handler should the Try scope use?",
+      "An Until Successful scope wraps a Try scope that performs a read-only database lookup. The Try must log a transient DB:CONNECTIVITY error and let Until Successful retry the lookup. Which handler should the Try scope use?",
       [
         "On Error Continue with DB:CONNECTIVITY",
         "On Error Continue with ANY",
@@ -151,8 +151,8 @@ const bank = [
         "A logger after the Try scope"
       ],
       2,
-      "On Error Propagate makes the Try fail and sends the error to the enclosing handler. On Error Continue treats the Try as successful and proceeds after it.",
-      "Which transient failures would you retry, and which failures would you return immediately?",
+      "Use On Error Propagate to log the error and let it escape the Try. Until Successful sees the failed attempt and retries. On Error Continue completes the Try successfully, so this error would not trigger a retry. If attempts are exhausted, Until Successful raises MULE:RETRY_EXHAUSTED.",
+      "What changes if the lookup becomes a write that might commit before the connection drops?",
       "https://docs.mulesoft.com/mule-runtime/latest/try-scope-concept"
     ],
     [
@@ -473,6 +473,7 @@ const perExam = 10;
 const app = document.querySelector("#app");
 const home = app.innerHTML;
 let examIndex, questionIndex, questions, answers;
+const previousCorrectPositions = new Map();
 
 function update(markup, focusSelector) {
   app.innerHTML = markup;
@@ -494,7 +495,26 @@ function showHome(focus = false) {
 function start(index) {
   examIndex = index;
   questionIndex = 0;
-  questions = bank.slice(index * perExam, (index + 1) * perExam);
+  questions = bank.slice(index * perExam, (index + 1) * perExam).map((question, offset) => {
+    const [topic, prompt, options, correct, ...feedback] = question;
+    const key = index * perExam + offset;
+    const shuffled = [...options];
+
+    for (let position = shuffled.length - 1; position > 0; position -= 1) {
+      const other = Math.floor(Math.random() * (position + 1));
+      [shuffled[position], shuffled[other]] = [shuffled[other], shuffled[position]];
+    }
+
+    let correctPosition = shuffled.indexOf(options[correct]);
+    if (correctPosition === previousCorrectPositions.get(key)) {
+      const shift = 1 + Math.floor(Math.random() * (shuffled.length - 1));
+      const other = (correctPosition + shift) % shuffled.length;
+      [shuffled[correctPosition], shuffled[other]] = [shuffled[other], shuffled[correctPosition]];
+      correctPosition = other;
+    }
+    previousCorrectPositions.set(key, correctPosition);
+    return [topic, prompt, shuffled, correctPosition, ...feedback];
+  });
   answers = Array(perExam).fill(null);
   showQuestion();
 }
